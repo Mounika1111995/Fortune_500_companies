@@ -1,0 +1,501 @@
+,S.No.,URL,Name,CMPRs.,P/E,Mar CapRs.Cr.,Div Yld%,NP QtrRs.Cr.,Qtr Profit Var%,Sales QtrRs.Cr.,Qtr Sales Var%,ROCE%,ROE 5Yr%,ROE 3Yr%,ROE 7Yr%
+0,1.,https://www.screener.in/company/RELIANCE/consolidated/,Reliance Industries,1430.80,23.97,1936235.11,0.38,20589.00,-12.55,294059.00,12.50,10.48,8.73,8.91,8.74
+1,2.,https://www.screener.in/company/HDFCBANK/consolidated/,HDFC Bank,771.70,15.63,1188073.51,1.68,21074.22,8.05,87182.50,0.46,7.04,15.42,14.90,15.58
+2,3.,https://www.screener.in/company/BHARTIARTL/consolidated/,Bharti Airtel,1886.80,37.53,1149679.13,0.85,8502.80,-18.76,53981.60,19.62,13.48,14.88,17.27,11.92
+3,4.,https://www.screener.in/company/SBIN/consolidated/,SBI,1068.45,12.17,986245.34,1.49,22175.72,13.07,130589.72,4.76,6.47,14.97,17.12,12.59
+4,5.,https://www.screener.in/company/ICICIBANK/consolidated/,ICICI Bank,1263.40,16.70,905446.62,0.87,15680.64,9.28,49593.75,2.49,7.20,17.02,17.43,15.93
+5,6.,https://www.screener.in/company/TCS/consolidated/,TCS,2473.90,17.11,895078.67,2.43,13784.00,12.22,70698.00,9.65,63.03,49.36,51.90,46.31
+6,7.,https://www.screener.in/company/BAJFINANCE/consolidated/,Bajaj Finance,937.00,30.37,583371.92,0.47,5553.30,21.99,21605.79,18.10,10.82,19.86,19.54,19.28
+7,8.,https://www.screener.in/company/LT/consolidated/,Larsen & Toubro,4014.00,32.37,552178.76,0.85,3824.65,29.35,71449.70,10.49,14.49,14.34,14.14,14.45
+8,9.,https://www.screener.in/company/HINDUNILVR/consolidated/,Hind. Unilever,2250.90,48.40,528869.50,1.91,2994.00,8.62,16351.00,7.64,28.42,20.43,21.06,23.14
+9,10.,https://www.screener.in/company/LICI/consolidated/,Life Insurance,797.90,9.52,504671.57,1.50,12907.90,17.46,235954.23,15.81,53.13,62.37,62.91,64.38
+10,11.,https://www.screener.in/company/INFY/consolidated/,Infosys,1181.80,15.93,479293.57,4.06,8509.00,20.87,46402.00,13.38,39.95,30.67,30.82,29.59
+11,12.,https://www.screener.in/company/SUNPHARMA/consolidated/,Sun Pharma.Inds.,1808.30,35.75,433871.74,0.88,3381.17,18.73,15520.54,13.49,20.21,15.53,16.71,13.99
+12,13.,https://www.screener.in/company/ADANIPOWER/consolidated/,Adani Power,221.85,33.33,427830.95,0.00,4271.40,52.34,14223.09,-0.10,17.29,33.41,31.79,30.66
+13,14.,https://www.screener.in/company/MARUTI/consolidated/,Maruti Suzuki,13314.00,28.52,418595.59,1.01,3659.00,-6.45,52462.50,28.21,19.02,13.78,16.00,12.53
+14,15.,https://www.screener.in/company/ITC/consolidated/,ITC,314.90,19.13,394552.95,4.56,5018.45,9.62,20047.30,6.69,36.79,26.08,27.99,25.49
+15,16.,https://www.screener.in/company/AXISBANK/consolidated/,Axis Bank,1268.30,14.94,394264.94,0.08,7642.08,1.71,34170.99,5.30,6.24,14.09,15.67,12.44
+16,17.,https://www.screener.in/company/TITAN/consolidated/,Titan Company,4385.20,79.78,389311.99,0.25,1684.00,71.73,25416.00,43.27,19.14,28.10,31.80,27.34
+17,18.,https://www.screener.in/company/NTPC/consolidated/,NTPC,399.15,16.01,387042.43,2.09,5597.05,8.42,45845.68,1.72,10.83,12.78,12.89,12.44
+18,19.,https://www.screener.in/company/M&M/consolidated/,M & M,3097.50,24.11,385183.06,0.82,5021.47,54.61,52099.75,25.63,13.93,15.60,18.18,13.49
+19,20.,https://www.screener.in/company/ADANIPORTS/consolidated/,Adani Ports,1657.30,29.41,381835.14,0.42,3308.30,11.43,10737.56,26.50,14.14,16.63,17.57,16.64
+20,21.,https://www.screener.in/company/KOTAKBANK/consolidated/,Kotak Mah. Bank,383.30,20.28,381248.00,0.13,4924.29,4.75,17506.80,5.25,8.17,14.44,14.97,14.28
+21,22.,https://www.screener.in/company/ONGC/consolidated/,O N G C,299.55,9.92,376842.26,4.09,11946.42,16.36,167422.93,0.13,12.04,13.82,13.82,13.16
+22,23.,https://www.screener.in/company/ULTRACEMCO/consolidated/,UltraTech Cem.,11586.00,41.29,341415.29,0.67,3000.02,20.14,25799.47,11.86,12.78,11.34,10.87,11.97
+23,24.,https://www.screener.in/company/HCLTECH/consolidated/,HCL Technologies,1199.10,18.74,325395.58,4.50,4490.00,4.20,33981.00,12.35,30.60,23.51,24.10,23.05
+24,25.,https://www.screener.in/company/BEL/consolidated/,Bharat Electron,431.30,52.86,315270.76,0.56,1579.70,20.45,7153.85,23.97,38.88,24.42,26.44,23.56
+25,26.,https://www.screener.in/company/ADANIENT/consolidated/,Adani Enterp.,2408.40,98.70,313309.78,0.05,-166.79,-121.16,32439.31,20.30,6.00,7.51,7.57,7.32
+26,27.,https://www.screener.in/company/JSWSTEEL/consolidated/,JSW Steel,1264.50,39.56,309227.65,0.22,2410.00,218.40,45991.00,11.15,8.11,14.42,7.42,15.09
+27,28.,https://www.screener.in/company/DMART/consolidated/,Avenue Super.,4585.90,104.39,299057.39,0.00,855.78,18.27,18100.88,13.32,17.95,13.24,14.50,13.69
+28,29.,https://www.screener.in/company/COALINDIA/consolidated/,Coal India,481.45,9.54,296704.56,5.50,10907.79,12.86,46490.03,22.91,35.34,42.06,38.20,42.68
+29,30.,https://www.screener.in/company/POWERGRID/consolidated/,Power Grid Corpn,318.35,19.07,296084.72,2.83,4184.96,8.37,12395.09,10.35,12.78,18.49,18.11,18.22
+30,31.,https://www.screener.in/company/HAL/consolidated/,Hind.Aeronautics,4338.80,32.62,290168.10,0.92,1866.66,29.65,7698.80,10.66,33.88,27.00,27.30,26.11
+31,32.,https://www.screener.in/company/NESTLEIND/,Nestle India,1458.60,81.48,281263.93,0.93,1114.11,28.84,6747.79,22.60,84.21,97.56,92.33,94.61
+32,33.,https://www.screener.in/company/BAJAJFINSV/consolidated/,Bajaj Finserv,1747.20,28.15,279648.09,0.06,5226.26,5.05,38493.79,5.19,10.52,13.74,13.84,13.57
+33,34.,https://www.screener.in/company/BAJAJ-AUTO/consolidated/,Bajaj Auto,9994.00,31.24,279330.14,2.10,2749.82,27.83,16204.45,23.05,28.06,21.81,23.22,21.92
+34,35.,https://www.screener.in/company/TATASTEEL/consolidated/,Tata Steel,211.36,26.97,263851.83,1.70,2730.37,697.08,57002.40,6.25,8.83,14.25,6.23,12.61
+35,36.,https://www.screener.in/company/HINDZINC/,Hindustan Zinc,595.95,18.39,251807.89,1.85,4997.00,67.91,13488.00,49.19,69.31,50.29,68.77,37.55
+36,37.,https://www.screener.in/company/ETERNAL/consolidated/,Eternal,247.03,651.35,238392.61,0.00,174.00,346.15,17292.00,196.45,2.97,-1.51,1.35,-4.01
+37,38.,https://www.screener.in/company/ASIANPAINT/consolidated/,Asian Paints,2444.50,57.46,234475.90,1.01,1073.92,5.54,8867.02,3.71,25.72,25.92,26.33,25.90
+38,39.,https://www.screener.in/company/HINDALCO/consolidated/,Hindalco Inds.,1038.00,13.47,233262.11,0.48,2049.00,-15.80,66521.00,13.93,14.80,12.26,12.06,11.36
+39,40.,https://www.screener.in/company/SHRIRAMFIN/consolidated/,Shriram Finance,937.35,22.00,220529.06,1.06,3020.95,40.94,12513.43,9.25,11.47,15.54,15.78,15.25
+40,41.,https://www.screener.in/company/WIPRO/consolidated/,Wipro,200.65,15.95,210459.68,5.48,3521.60,-1.90,24236.30,7.70,17.88,16.36,15.51,16.85
+41,42.,https://www.screener.in/company/ADANIGREEN/consolidated/,Adani Green,1227.15,111.55,202133.22,0.00,514.00,55.75,3502.00,13.96,7.02,14.41,13.01,13.79
+42,43.,https://www.screener.in/company/IOC/consolidated/,I O C L,142.25,5.62,200874.62,4.92,13502.26,694.54,205157.37,5.74,7.36,15.51,13.10,14.22
+43,44.,https://www.screener.in/company/EICHERMOT/consolidated/,Eicher Motors,7109.00,36.10,195009.96,0.98,1420.61,25.12,6114.04,22.94,29.81,20.19,23.32,20.76
+44,45.,https://www.screener.in/company/GRASIM/consolidated/,Grasim Inds,2794.50,41.23,190171.98,0.36,2232.95,34.68,44311.97,25.25,7.50,7.31,6.41,7.15
+45,46.,https://www.screener.in/company/SBILIFE/,SBI Life Insuran,1819.00,73.86,182448.76,0.15,804.64,-1.09,4071.03,-82.35,14.95,14.04,14.14,14.46
+46,47.,https://www.screener.in/company/VBL/consolidated/,Varun Beverages,513.70,54.60,173748.55,0.29,878.72,20.08,6574.19,18.09,19.71,22.47,21.47,21.44
+47,48.,https://www.screener.in/company/DIVISLAB/consolidated/,Divi's Lab.,6502.50,68.14,172620.94,0.46,583.00,8.20,2604.00,12.29,20.44,18.06,14.15,18.39
+48,49.,https://www.screener.in/company/INDIGO/,Interglobe Aviat,4295.30,36.64,166080.35,0.23,612.60,-21.69,23471.90,6.16,17.34,,,
+49,50.,https://www.screener.in/company/TVSMOTOR/consolidated/,TVS Motor Co.,3492.90,56.90,165943.18,0.34,891.26,55.36,14755.52,33.72,15.35,24.55,27.22,24.07
+50,51.,https://www.screener.in/company/JIOFIN/consolidated/,Jio Financial,246.37,105.80,162681.60,0.20,272.22,-13.88,1018.51,106.49,1.86,,1.23,
+51,52.,https://www.screener.in/company/ICICIAMC/,ICICI AMC,3290.20,49.31,162620.94,0.45,763.42,10.37,1517.01,19.53,115.10,80.08,82.96,
+52,53.,https://www.screener.in/company/ADANIENSOL/consolidated/,Adani Energy Sol,1342.25,70.64,161242.16,0.00,722.65,5.66,7443.27,16.76,9.71,11.09,10.69,11.19
+53,54.,https://www.screener.in/company/ABB/,A B B,7230.00,91.76,153209.76,0.54,432.85,-18.35,3557.01,5.71,29.93,21.60,24.70,18.57
+54,55.,https://www.screener.in/company/TMCV/,Tata Motors,409.90,331.46,150938.76,0.00,561.00,31.66,20404.00,19.74,,,,
+55,56.,https://www.screener.in/company/POWERINDIA/,Hitachi Energy,33550.00,169.54,149540.28,0.02,261.42,119.97,2082.21,28.51,19.44,13.15,12.25,
+56,57.,https://www.screener.in/company/BSE/consolidated/,BSE,3640.50,67.97,148277.23,0.16,596.59,175.79,1244.10,61.97,46.57,17.90,22.50,14.47
+57,58.,https://www.screener.in/company/PFC/consolidated/,Power Fin.Corpn.,448.40,5.87,147976.56,3.52,8211.90,8.14,29094.81,8.57,9.73,21.04,20.95,20.58
+58,59.,https://www.screener.in/company/HYUNDAI/,Hyundai Motor I,1817.60,25.99,147687.47,1.16,1194.92,6.30,17452.70,7.46,54.25,27.27,34.81,24.86
+59,60.,https://www.screener.in/company/TRENT/consolidated/,Trent,4144.60,84.72,147335.33,0.12,413.10,25.83,5027.99,19.23,27.80,23.81,28.64,19.23
+60,61.,https://www.screener.in/company/CUMMINSIND/consolidated/,Cummins India,5266.40,62.68,145984.61,0.98,486.06,4.41,3054.92,-1.33,36.32,22.61,26.27,21.30
+61,62.,https://www.screener.in/company/DLF/consolidated/,DLF,587.00,33.69,145300.80,1.02,1203.36,56.10,2020.22,32.15,6.51,6.50,8.04,5.32
+62,63.,https://www.screener.in/company/TECHM/consolidated/,Tech Mahindra,1473.50,28.87,144379.61,3.05,1356.40,16.04,15076.10,12.64,23.14,15.94,13.66,16.71
+63,64.,https://www.screener.in/company/TATAPOWER/consolidated/,Tata Power Co.,444.55,37.56,142048.82,0.51,1194.33,-25.10,13948.41,-9.37,10.81,10.26,11.55,8.60
+64,65.,https://www.screener.in/company/TORNTPHARM/consolidated/,Torrent Pharma.,4185.10,61.44,141642.80,0.76,635.00,27.63,3303.00,17.59,27.05,22.64,23.78,21.31
+65,66.,https://www.screener.in/company/TATACAP/consolidated/,Tata Capital,333.15,28.99,141417.81,0.00,1466.27,42.82,8160.10,9.12,8.58,14.39,13.24,
+66,67.,https://www.screener.in/company/PIDILITIND/consolidated/,Pidilite Inds.,1375.70,60.50,140015.35,0.73,623.84,12.64,3709.91,10.12,29.84,21.60,21.72,22.37
+67,68.,https://www.screener.in/company/SOLARINDS/consolidated/,Solar Industries,15439.00,96.21,139707.60,0.06,466.54,41.73,2548.32,29.15,38.13,29.89,32.61,28.49
+68,69.,https://www.screener.in/company/BRITANNIA/consolidated/,Britannia Inds.,5726.00,57.11,137921.19,1.31,682.14,16.89,4969.82,8.21,52.99,54.35,58.29,47.23
+69,70.,https://www.screener.in/company/MUTHOOTFIN/consolidated/,Muthoot Finance,3424.20,15.77,137470.84,0.88,2823.48,101.85,8187.60,57.77,13.19,20.73,18.73,21.65
+70,71.,https://www.screener.in/company/BANKBARODA/consolidated/,Bank of Baroda,263.46,7.00,136244.71,3.17,5500.66,4.40,33599.84,3.16,6.29,12.44,15.80,10.45
+71,72.,https://www.screener.in/company/IRFC/,I R F C,104.21,19.44,136186.90,2.02,1802.19,10.52,6661.37,-1.51,5.83,13.97,13.61,13.53
+72,73.,https://www.screener.in/company/SIEMENS/consolidated/,Siemens,3808.20,82.92,135617.81,0.00,277.80,-10.62,3830.70,14.01,15.83,14.17,15.02,13.28
+73,74.,https://www.screener.in/company/GROWW/consolidated/,Billionbrains,214.99,64.75,134876.05,0.00,686.35,122.06,1505.37,87.93,37.32,25.10,33.94,
+74,75.,https://www.screener.in/company/CHOLAFIN/consolidated/,Cholaman.Inv.&Fn,1562.90,25.46,133209.78,0.13,1645.20,30.62,8416.71,19.46,9.70,19.84,19.67,19.25
+75,76.,https://www.screener.in/company/BPCL/consolidated/,B P C L,300.45,5.22,130350.40,5.82,7188.40,89.98,119029.43,5.18,16.22,22.95,22.44,21.56
+76,77.,https://www.screener.in/company/CGPOWER/consolidated/,CG Power & Ind,813.35,115.12,128097.48,0.16,283.91,18.42,3175.35,26.22,37.48,,45.00,
+77,78.,https://www.screener.in/company/MOTHERSON/consolidated/,Samvardh. Mothe.,121.21,36.29,127930.40,0.47,1072.27,20.06,31409.39,13.53,13.66,9.63,10.64,10.18
+78,79.,https://www.screener.in/company/UNIONBANK/consolidated/,Union Bank (I),165.94,6.52,126672.05,2.86,5503.61,9.83,26675.95,-4.28,6.30,14.13,16.14,11.99
+79,80.,https://www.screener.in/company/LTM/consolidated/,LTM,4269.60,23.44,126645.44,1.52,1387.30,19.36,11291.70,15.56,29.60,25.70,23.14,26.20
+80,81.,https://www.screener.in/company/HDFCLIFE/consolidated/,HDFC Life Insur.,586.90,66.22,126642.43,0.36,497.49,4.66,19890.03,-17.78,10.30,10.57,10.78,11.93
+81,82.,https://www.screener.in/company/TMPV/consolidated/,Tata Motors PVeh,341.55,20.93,125773.59,1.76,-3483.00,-150.54,70108.00,-25.79,19.97,16.93,29.79,9.34
+82,83.,https://www.screener.in/company/PNB/consolidated/,Punjab Natl.Bank,109.36,7.06,125686.83,2.65,5576.54,15.72,32889.23,3.12,6.32,7.44,9.41,4.69
+83,84.,https://www.screener.in/company/JINDALSTEL/consolidated/,Jindal Steel,1223.10,30.95,124766.98,0.16,1041.24,172.66,16217.93,23.02,9.70,11.26,9.84,9.96
+84,85.,https://www.screener.in/company/BHEL/consolidated/,B H E L,352.41,150.71,122711.39,0.14,390.40,189.83,8473.10,16.44,4.87,-0.65,1.92,-0.70
+85,86.,https://www.screener.in/company/CANBK/consolidated/,Canara Bank,134.65,6.05,122136.32,2.97,5174.37,24.67,30937.71,0.61,6.79,14.03,16.96,11.34
+86,87.,https://www.screener.in/company/POLYCAB/consolidated/,Polycab India,8110.50,46.50,122109.37,0.43,630.17,35.87,7636.13,46.12,29.72,20.73,21.61,20.77
+87,88.,https://www.screener.in/company/ENRIN/,Siemens Ener.Ind,3278.80,95.72,116764.79,0.12,312.90,51.67,1910.90,25.97,67.75,,,
+88,89.,https://www.screener.in/company/HDFCAMC/,HDFC AMC,2712.60,40.65,116226.31,1.66,623.29,-2.42,1050.48,16.56,42.88,29.78,31.75,30.31
+89,90.,https://www.screener.in/company/INDIANB/consolidated/,Indian Bank,851.85,9.36,114741.13,1.91,3173.55,6.42,17488.50,10.27,6.32,14.57,16.25,13.50
+90,91.,https://www.screener.in/company/GVT&D/,GE Vernova T&D,4466.20,102.33,114357.05,0.11,290.80,138.53,1700.64,58.40,54.74,11.79,21.27,7.88
+91,92.,https://www.screener.in/company/BAJAJHLDNG/consolidated/,Bajaj Holdings,10267.00,15.54,114261.44,0.91,2018.24,15.32,287.51,127.59,9.82,11.74,12.27,11.66
+92,93.,https://www.screener.in/company/TATACONSUM/consolidated/,Tata Consumer,1144.60,78.11,113265.24,0.72,384.52,41.52,5112.00,15.04,9.16,7.00,7.39,6.78
+93,94.,https://www.screener.in/company/IDEA/consolidated/,Vodafone Idea,10.22,,110726.58,0.00,-5286.00,3.72,11323.00,1.85,-1.93,,,
+94,95.,https://www.screener.in/company/DRREDDY/consolidated/,Dr Reddy's Labs,1322.90,19.83,110416.77,0.60,1189.60,-14.42,8753.40,4.44,22.69,17.46,20.10,16.73
+95,96.,https://www.screener.in/company/AMBUJACEM/consolidated/,Ambuja Cements,444.20,28.73,110375.58,0.45,366.97,-90.21,10276.65,9.19,10.50,9.75,9.16,9.74
+96,97.,https://www.screener.in/company/MAZDOCK/consolidated/,Mazagon Dock,2733.20,42.68,110251.82,0.63,674.16,108.79,3850.39,21.29,35.98,29.50,32.33,27.27
+97,98.,https://www.screener.in/company/APOLLOHOSP/consolidated/,Apollo Hospitals,7636.50,60.46,109801.15,0.25,516.30,38.72,6477.40,17.20,16.64,13.86,15.37,12.86
+98,99.,https://www.screener.in/company/GODREJCP/consolidated/,Godrej Consumer,1067.10,56.20,109190.43,1.87,497.91,11.97,4099.12,8.78,19.21,14.86,13.07,17.03
+99,100.,https://www.screener.in/company/INDUSTOWER/consolidated/,Indus Towers,409.95,15.14,108151.48,0.00,1792.90,0.78,8101.00,4.84,19.49,23.68,25.19,23.57
+100,101.,https://www.screener.in/company/LGEINDIA/,LG Electronics,1593.00,52.56,108128.44,0.00,89.67,-61.59,4114.39,-6.40,56.83,29.39,36.47,
+101,102.,https://www.screener.in/company/GAIL/consolidated/,GAIL (India),163.23,12.49,107325.35,4.59,1729.13,-19.90,35173.37,-4.51,14.05,13.65,12.08,14.51
+102,103.,https://www.screener.in/company/VEDL/consolidated/,Vedanta,271.55,12.29,106186.59,16.02,9352.00,70.89,24609.00,47.48,16.49,24.07,22.46,23.05
+103,104.,https://www.screener.in/company/BOSCHLTD/,Bosch,35995.00,45.95,106162.36,1.42,532.10,7.90,4885.60,9.40,21.11,13.55,14.95,13.77
+104,105.,https://www.screener.in/company/CIPLA/consolidated/,Cipla,1309.60,22.25,105787.21,0.99,674.25,-43.70,7074.48,0.02,22.72,15.20,16.02,14.02
+105,106.,https://www.screener.in/company/LUPIN/consolidated/,Lupin,2305.20,21.19,105388.93,0.52,1180.51,75.99,7167.52,24.27,21.30,7.64,13.40,5.75
+106,107.,https://www.screener.in/company/HEROMOTOCO/consolidated/,Hero Motocorp,5099.00,18.44,102025.78,3.24,1275.15,22.49,12486.82,21.71,30.34,19.16,20.74,20.39
+107,108.,https://www.screener.in/company/GMRAIRPORT/consolidated/,GMR Airports,96.43,,101820.21,0.00,173.96,317.80,3994.03,50.53,6.92,,,
+108,109.,https://www.screener.in/company/MARICO/consolidated/,Marico,775.00,58.70,100606.54,1.35,460.00,12.03,3537.00,26.59,45.16,38.11,38.65,37.92
+109,110.,https://www.screener.in/company/LLOYDSME/consolidated/,Lloyds Metals,1764.40,40.31,99297.80,0.06,1089.56,169.05,5058.08,201.94,38.28,45.22,46.19,
+110,111.,https://www.screener.in/company/JSWENERGY/consolidated/,JSW Energy,561.15,42.60,98610.46,0.36,528.75,173.41,4081.76,67.36,6.49,7.94,7.67,7.82
+111,112.,https://www.screener.in/company/MAXHEALTH/consolidated/,Max Healthcare,993.05,66.24,96642.88,0.15,300.92,17.20,2067.52,10.66,14.88,12.01,13.92,11.24
+112,113.,https://www.screener.in/company/UNITDSPR/consolidated/,United Spirits,1325.60,54.81,96417.63,0.91,418.00,11.77,3694.00,7.60,26.50,18.51,19.59,18.96
+113,114.,https://www.screener.in/company/ASHOKLEY/consolidated/,Ashok Leyland,162.09,26.40,95209.31,1.93,862.24,34.52,14830.24,23.63,14.26,15.46,24.67,15.23
+114,115.,https://www.screener.in/company/RECLTD/consolidated/,REC Ltd,354.30,5.72,93295.13,5.08,3375.08,-21.69,14563.82,-5.02,9.71,21.00,21.14,20.42
+115,116.,https://www.screener.in/company/MANKIND/consolidated/,Mankind Pharma,2246.70,49.94,92750.14,0.04,413.88,29.05,3567.20,11.52,15.98,20.20,17.75,
+116,117.,https://www.screener.in/company/NTPCGREEN/consolidated/,NTPC Green Ene.,109.85,165.66,92563.23,0.00,17.32,-73.36,653.29,29.34,4.89,,4.34,
+117,118.,https://www.screener.in/company/ABCAPITAL/consolidated/,Aditya Birla Cap,345.50,25.52,90539.05,0.00,965.85,40.30,11952.09,27.40,9.33,14.47,16.17,13.54
+118,119.,https://www.screener.in/company/INDHOTEL/consolidated/,Indian Hotels Co,635.85,50.11,90508.94,0.35,954.24,20.34,2841.96,12.20,17.21,7.47,14.55,7.28
+119,120.,https://www.screener.in/company/BHARATFORG/consolidated/,Bharat Forge,1881.60,77.04,89957.16,0.45,272.80,40.77,4342.93,24.96,12.18,10.57,10.78,11.27
+120,121.,https://www.screener.in/company/ZYDUSLIFE/consolidated/,Zydus Lifesci.,891.90,17.57,89746.01,1.23,1022.90,7.70,6864.50,30.28,24.31,20.74,18.79,19.87
+121,122.,https://www.screener.in/company/WAAREEENER/consolidated/,Waaree Energies,3118.80,22.85,89712.70,0.06,1126.26,70.64,8480.25,111.80,38.78,31.62,31.21,31.17
+122,123.,https://www.screener.in/company/LODHA/consolidated/,Lodha Developers,897.90,26.17,89700.11,0.47,1008.10,9.35,4713.50,11.58,16.58,12.95,14.04,12.86
+123,124.,https://www.screener.in/company/LENSKART/consolidated/,Lenskart Solut.,515.95,236.47,89590.38,0.00,132.71,7141.21,2307.73,38.28,5.57,0.51,1.16,
+124,125.,https://www.screener.in/company/MEESHO/consolidated/,Meesho,193.13,,88328.67,0.00,-490.68,-678.67,3517.60,31.32,-8.71,,-110.48,
+125,126.,https://www.screener.in/company/ICICIGI/,ICICI Lombard,1763.20,31.72,87916.61,0.71,546.56,7.25,6824.79,12.78,23.52,17.46,17.90,18.11
+126,127.,https://www.screener.in/company/TORNTPOWER/consolidated/,Torrent Power,1736.00,27.70,87477.66,1.09,654.74,35.20,6777.87,4.28,15.95,15.52,17.99,15.09
+127,128.,https://www.screener.in/company/SHREECEM/consolidated/,Shree Cement,24195.00,48.71,87297.37,0.45,267.65,37.90,4800.52,4.98,6.71,10.47,8.14,10.95
+128,129.,https://www.screener.in/company/OFSS/consolidated/,Oracle Fin.Serv.,9726.50,32.08,84681.29,2.72,841.70,30.72,2065.20,20.33,45.28,28.68,30.33,27.99
+129,130.,https://www.screener.in/company/NHPC/consolidated/,NHPC Ltd,83.20,26.45,83574.69,2.30,320.60,-5.24,2220.73,-2.89,7.42,9.49,9.20,9.18
+130,131.,https://www.screener.in/company/IDBI/consolidated/,IDBI Bank,75.88,8.86,81589.23,2.77,2012.56,-3.85,7803.71,11.75,6.50,11.30,13.25,5.33
+131,132.,https://www.screener.in/company/AUROPHARMA/consolidated/,Aurobindo Pharma,1389.50,22.85,80702.39,0.29,909.80,12.87,8645.90,8.36,14.18,11.59,10.15,12.89
+132,133.,https://www.screener.in/company/OIL/consolidated/,Oil India,490.80,13.69,79833.91,2.34,1435.89,-10.74,8330.09,-0.08,12.89,18.21,18.14,17.69
+133,134.,https://www.screener.in/company/HINDPETRO/consolidated/,H P C L,374.55,5.18,79697.59,2.80,4011.40,57.70,115153.20,4.11,10.52,16.84,12.56,16.93
+134,135.,https://www.screener.in/company/NMDC/consolidated/,NMDC,90.37,11.51,79451.66,3.65,1757.29,-6.67,7610.79,15.88,29.59,26.16,23.55,23.10
+135,136.,https://www.screener.in/company/DABUR/consolidated/,Dabur India,441.50,42.14,78308.42,1.81,553.61,9.44,3558.65,6.06,20.24,20.17,18.63,21.32
+136,137.,https://www.screener.in/company/HAVELLS/consolidated/,Havells India,1240.60,45.11,77817.48,0.81,723.39,39.63,6705.20,2.47,24.92,18.87,18.78,19.00
+137,138.,https://www.screener.in/company/POLICYBZR/consolidated/,PB Fintech.,1666.20,133.04,77093.92,0.00,189.43,164.87,1771.15,37.13,5.90,-4.93,-0.61,-7.76
+138,139.,https://www.screener.in/company/SAIL/consolidated/,S A I L,184.62,25.18,76257.76,0.87,374.03,189.16,27371.42,11.77,6.76,9.49,4.86,8.85
+139,140.,https://www.screener.in/company/AUBANK/,AU Small Finance,1015.95,28.79,76029.51,0.10,831.87,65.15,5019.15,17.53,7.66,14.45,13.94,15.20
+140,141.,https://www.screener.in/company/BHARTIHEXA/,Bharti Hexacom,1517.40,43.05,75870.00,0.66,473.70,48.68,2359.80,4.85,17.44,8.88,18.31,1.13
+141,142.,https://www.screener.in/company/NYKAA/consolidated/,FSN E-Commerce,264.76,500.70,75810.91,0.00,67.74,178.56,2873.26,26.73,9.59,4.17,2.97,3.12
+142,143.,https://www.screener.in/company/MCX/consolidated/,Multi Comm. Exc.,2971.50,80.84,75770.83,0.20,401.12,150.64,665.62,120.86,42.86,15.53,17.57,14.81
+143,144.,https://www.screener.in/company/PERSISTENT/consolidated/,Persistent Systems,4800.00,39.19,75720.00,0.73,529.26,33.73,4055.94,25.10,34.43,24.87,25.38,23.19
+144,145.,https://www.screener.in/company/SUZLON/consolidated/,Suzlon Energy,55.58,23.40,75617.09,0.00,445.28,15.08,4236.09,42.40,32.52,,,
+145,146.,https://www.screener.in/company/SRF/consolidated/,SRF,2518.60,40.37,74657.56,0.36,432.66,85.49,3712.53,6.34,12.27,17.01,14.63,17.42
+146,147.,https://www.screener.in/company/SWIGGY/consolidated/,Swiggy,270.30,,74611.28,0.00,-1065.00,-31.38,6148.00,54.01,-29.22,,,
+147,148.,https://www.screener.in/company/ICICIPRULI/consolidated/,ICICI Pru Life,513.85,46.34,74512.24,0.17,623.91,61.94,3185.46,-79.69,10.14,8.64,8.78,9.67
+148,149.,https://www.screener.in/company/NATIONALUM/consolidated/,Natl. Aluminium,399.30,12.65,73336.71,2.63,1722.44,-16.68,5012.82,-4.84,39.59,23.14,25.72,19.63
+149,150.,https://www.screener.in/company/BAJAJHFL/,Bajaj Housing,87.18,28.26,72641.29,0.00,669.19,14.06,2902.61,15.92,8.84,13.24,13.28,12.40
+150,151.,https://www.screener.in/company/INDUSINDBK/consolidated/,IndusInd Bank,916.05,80.25,71370.01,0.16,594.17,125.51,11005.42,3.49,5.68,8.65,6.61,9.03
+151,152.,https://www.screener.in/company/FEDERALBNK/consolidated/,Federal Bank,286.95,16.28,70725.86,0.42,1392.32,22.92,7946.61,11.80,6.39,13.04,12.93,12.64
+152,153.,https://www.screener.in/company/PAYTM/consolidated/,One 97,1095.80,129.46,70143.22,0.00,225.00,208.17,2194.00,20.02,-10.14,-14.49,-10.82,-21.26
+153,154.,https://www.screener.in/company/LTF/consolidated/,L&T Finance Ltd,279.73,23.34,70063.95,0.98,809.16,26.79,4771.03,18.60,8.38,7.70,10.80,7.75
+154,155.,https://www.screener.in/company/ATGL/,Adani Total Gas,634.70,109.60,69804.95,0.04,155.84,4.32,1548.58,15.92,15.16,18.01,16.66,19.91
+155,156.,https://www.screener.in/company/FORTIS/consolidated/,Fortis Health.,922.95,69.14,69678.86,0.11,197.40,0.19,2265.01,17.46,11.96,6.33,8.67,4.37
+156,157.,https://www.screener.in/company/GICRE/consolidated/,General Insuranc,393.40,7.17,69018.10,2.54,1725.66,2.92,12588.62,12.97,13.32,11.05,12.74,9.75
+157,158.,https://www.screener.in/company/GLENMARK/consolidated/,Glenmark Pharma.,2406.30,25.09,67905.98,0.10,403.23,55.23,3900.62,15.15,19.40,-1.49,-10.08,1.85
+158,159.,https://www.screener.in/company/DIXON/consolidated/,Dixon Technolog.,11166.50,48.19,67894.44,0.07,320.56,67.80,10671.59,2.08,39.95,26.94,28.07,26.48
+159,160.,https://www.screener.in/company/IOB/,I O B,35.00,12.94,67398.06,0.00,1505.45,43.23,8488.96,11.21,6.06,11.03,12.19,4.32
+160,161.,https://www.screener.in/company/ALKEM/consolidated/,Alkem Lab,5400.00,26.90,64565.10,0.83,653.03,7.98,3736.82,10.74,20.38,18.76,17.28,18.46
+161,162.,https://www.screener.in/company/SCHAEFFLER/,Schaeffler India,4124.80,51.56,64472.14,0.85,319.71,20.46,2506.96,18.81,27.90,20.12,20.03,18.29
+162,163.,https://www.screener.in/company/NAM-INDIA/consolidated/,Nippon Life Ind.,1009.95,42.14,64446.53,1.78,384.72,28.84,738.73,30.39,43.80,28.27,31.94,26.48
+163,164.,https://www.screener.in/company/UNOMINDA/consolidated/,Uno Minda,1112.50,55.49,64238.18,0.20,300.48,27.58,5018.06,19.93,18.83,16.09,17.85,15.72
+164,165.,https://www.screener.in/company/BANKINDIA/consolidated/,Bank of India,139.87,6.25,63678.17,2.90,2814.27,6.66,19051.83,4.01,6.17,8.26,9.81,4.08
+165,166.,https://www.screener.in/company/JSL/consolidated/,Jindal Stain.,767.40,21.40,63265.96,0.39,827.78,30.02,10517.55,6.16,18.16,21.80,18.34,20.11
+166,167.,https://www.screener.in/company/PHOENIXLTD/consolidated/,Phoenix Mills,1765.00,50.85,63123.54,0.14,485.41,50.04,1233.20,21.34,12.83,10.08,11.00,9.26
+167,168.,https://www.screener.in/company/NAUKRI/consolidated/,Info Edg.(India),972.85,46.68,63081.60,0.62,316.75,12.42,819.41,13.43,3.00,3.80,0.89,3.35
+168,169.,https://www.screener.in/company/YESBANK/consolidated/,Yes Bank,19.93,17.81,62541.22,0.00,1082.32,45.35,7662.27,0.51,5.98,4.39,5.34,-4.20
+169,170.,https://www.screener.in/company/LINDEINDIA/,Linde India,7320.00,106.97,62424.96,0.06,191.59,68.08,701.03,15.71,16.90,12.81,14.25,11.36
+170,171.,https://www.screener.in/company/RVNL/consolidated/,Rail Vikas,297.65,54.12,62060.62,0.58,324.14,3.66,4684.46,2.56,14.72,17.79,17.45,17.45
+171,172.,https://www.screener.in/company/SBICARD/,SBI Cards,643.90,28.28,61273.87,0.39,609.30,14.06,4934.50,5.57,10.10,19.03,16.80,19.45
+172,173.,https://www.screener.in/company/PRESTIGE/consolidated/,Prestige Estates,1414.40,62.78,60922.48,0.13,244.70,1157.63,3872.60,134.06,7.66,6.15,5.98,6.42
+173,174.,https://www.screener.in/company/OBEROIRLTY/consolidated/,Oberoi Realty,1669.60,26.92,60707.03,0.48,622.64,3.55,1492.64,5.78,17.73,13.06,14.83,12.33
+174,175.,https://www.screener.in/company/MAHABANK/consolidated/,Bank of Maha,78.37,8.59,60278.72,1.91,2044.88,36.11,7755.18,15.22,6.03,20.14,22.75,17.61
+175,176.,https://www.screener.in/company/IDFCFIRSTB/,IDFC First Bank,69.64,36.61,59909.98,0.36,318.94,4.89,10552.77,12.11,5.99,5.82,5.72,3.43
+176,177.,https://www.screener.in/company/LAURUSLABS/consolidated/,Laurus Labs,1100.95,66.87,59435.51,0.11,282.09,19.46,1811.57,5.31,17.66,15.00,10.34,17.79
+177,178.,https://www.screener.in/company/COROMANDEL/consolidated/,Coromandel Inter,1981.70,27.56,58463.05,0.61,488.47,-1.15,8779.45,26.59,23.20,22.55,20.63,23.10
+178,179.,https://www.screener.in/company/BIOCON/consolidated/,Biocon,359.65,71.00,58295.95,0.14,-51.80,1469.95,4173.00,9.20,6.25,5.99,4.94,6.89
+179,180.,https://www.screener.in/company/FACT/consolidated/,F A C T,899.20,3928.74,58184.71,0.02,-67.90,-948.75,1567.84,65.14,8.65,,27.36,
+180,181.,https://www.screener.in/company/VMM/consolidated/,Vishal Mega Mart,122.29,72.67,57148.90,0.00,312.92,19.11,3670.41,17.04,13.10,6.63,8.39,
+181,182.,https://www.screener.in/company/JSWINFRA/consolidated/,JSW Infrast,271.98,35.25,57115.84,0.29,364.85,10.69,1349.66,14.20,13.92,16.19,17.94,14.69
+182,183.,https://www.screener.in/company/TIINDIA/consolidated/,Tube Investments,2947.90,92.31,57057.45,0.12,278.97,-4.48,5800.99,20.55,21.83,21.51,21.18,21.10
+183,184.,https://www.screener.in/company/COLPAL/,Colgate-Palmoliv,2096.20,42.77,57013.63,2.43,323.86,2.25,1486.13,1.66,105.34,73.20,72.39,67.55
+184,185.,https://www.screener.in/company/GODREJPROP/consolidated/,Godrej Propert.,1835.20,34.58,55277.64,0.00,193.87,29.86,498.36,-48.56,6.57,5.22,7.33,5.50
+185,186.,https://www.screener.in/company/BERGEPAINT/consolidated/,Berger Paints,473.10,49.23,55163.59,0.80,271.35,5.10,2983.97,0.30,24.90,21.91,21.40,22.15
+186,187.,https://www.screener.in/company/MRF/consolidated/,MRF,129710.00,24.05,55011.87,0.18,691.83,137.49,8050.43,14.99,13.62,8.75,9.77,9.40
+187,188.,https://www.screener.in/company/MFSL/consolidated/,Max Financial,1585.70,380.90,54724.85,0.00,44.76,-34.95,14258.93,59.81,8.13,9.42,8.77,9.54
+188,189.,https://www.screener.in/company/HDBFS/,HDB FINANC SER,656.60,21.43,54519.29,0.30,750.60,41.38,4745.40,11.24,9.15,15.59,15.74,
+189,190.,https://www.screener.in/company/UPL/consolidated/,UPL,641.85,28.52,54166.04,0.93,490.00,-52.47,12269.00,12.49,7.66,8.45,4.37,9.44
+190,191.,https://www.screener.in/company/ABBOTINDIA/,Abbott India,25435.00,35.46,54049.38,1.87,375.96,4.21,1724.04,6.80,46.25,32.32,34.24,30.91
+191,192.,https://www.screener.in/company/APLAPOLLO/consolidated/,APL Apollo Tubes,1905.00,46.32,52893.93,0.30,310.04,42.90,5815.13,7.04,22.36,22.81,21.23,22.27
+192,193.,https://www.screener.in/company/KRT/,Knowledge Realty,119.15,28.80,52835.87,2.63,721.28,,0.00,,13.17,,16.10,
+193,194.,https://www.screener.in/company/HINDCOPPER/,Hindustan Copper,534.85,77.53,51721.28,0.27,156.31,148.51,687.34,109.70,23.75,16.73,15.82,9.22
+194,195.,https://www.screener.in/company/COFORGE/consolidated/,Coforge,1195.90,40.87,51381.50,1.27,296.70,55.54,4188.10,28.54,20.34,21.36,20.87,21.18
+195,196.,https://www.screener.in/company/SUNDARMFIN/consolidated/,Sundaram Finance,4534.80,23.89,50383.38,0.77,541.36,30.07,2513.95,14.78,9.64,14.73,14.58,14.41
+196,197.,https://www.screener.in/company/BDL/,Bharat Dynamics,1364.10,86.22,50002.79,0.34,72.92,-50.44,566.63,-31.91,19.66,14.46,14.61,15.93
+197,198.,https://www.screener.in/company/PATANJALI/,Patanjali Foods,459.45,29.77,49992.95,0.76,593.76,68.21,10483.71,16.53,15.55,11.79,10.26,
+198,199.,https://www.screener.in/company/APARINDS/consolidated/,Apar Inds.,12331.00,49.95,49531.55,0.41,208.93,29.80,5479.73,16.18,32.70,22.26,24.67,20.50
+199,200.,https://www.screener.in/company/543225/consolidated/,Altius Telecom,161.10,50.41,49093.61,7.28,290.10,36.59,6033.60,0.33,8.17,2.76,5.40,
+200,201.,https://www.screener.in/company/THERMAX/consolidated/,Thermax,4077.60,75.83,48587.17,0.34,205.01,40.63,2634.68,4.19,16.22,11.72,13.41,11.29
+201,202.,https://www.screener.in/company/MOTILALOFS/consolidated/,Motil.Oswal.Fin.,800.25,25.77,48163.85,0.75,-219.11,-241.64,2676.20,124.84,12.65,22.40,23.19,22.36
+202,203.,https://www.screener.in/company/VOLTAS/consolidated/,Voltas,1430.40,91.28,47329.75,0.49,84.46,-22.26,3070.77,-1.11,17.64,8.67,7.67,9.67
+203,204.,https://www.screener.in/company/KEI/consolidated/,KEI Industries,4857.50,53.96,46437.99,0.09,234.86,42.50,2954.70,19.51,21.29,18.05,18.09,18.75
+204,205.,https://www.screener.in/company/PIIND/consolidated/,P I Industries,3054.80,33.96,46346.85,0.52,311.30,-39.61,1375.70,-27.63,22.86,18.23,19.01,18.30
+205,206.,https://www.screener.in/company/PREMIERENE/consolidated/,Premier Energies,1018.15,34.73,46219.07,0.10,391.62,53.48,1936.46,13.02,41.12,35.98,42.94,
+206,207.,https://www.screener.in/company/SUPREMEIND/consolidated/,Supreme Inds.,3622.60,48.24,46016.75,0.94,433.57,47.50,3527.66,16.54,21.19,19.92,18.12,21.53
+207,208.,https://www.screener.in/company/RADICO/,Radico Khaitan,3423.10,86.39,45834.60,0.12,155.09,69.07,1546.75,19.51,16.24,12.77,11.71,13.51
+208,209.,https://www.screener.in/company/COCHINSHIP/,Cochin Shipyard,1733.40,64.11,45602.42,0.56,137.69,-25.29,1165.37,8.93,20.35,13.99,13.47,14.53
+209,210.,https://www.screener.in/company/PIRAMALFIN/consolidated/,Piramal Finance.,1998.60,173.72,45303.81,0.00,501.77,-901.31,3424.01,19.99,6.49,4.65,0.66,
+210,211.,https://www.screener.in/company/TATACOMM/consolidated/,Tata Comm,1580.50,40.95,45044.25,1.58,259.27,-14.46,6554.15,9.41,14.69,74.25,48.06,
+211,212.,https://www.screener.in/company/HUDCO/consolidated/,H U D C O,220.87,15.90,44215.97,2.06,713.00,-3.00,3431.20,24.31,9.62,13.11,13.51,13.10
+212,213.,https://www.screener.in/company/NLCINDIA/consolidated/,NLC India,316.60,16.82,43900.92,1.14,724.01,-0.31,4443.05,0.72,10.51,10.36,12.24,10.64
+213,214.,https://www.screener.in/company/MPHASIS/consolidated/,Mphasis,2276.70,23.00,43443.73,2.50,509.64,14.14,4242.67,14.36,22.80,19.45,18.41,19.68
+214,215.,https://www.screener.in/company/M&MFIN/consolidated/,M & M Fin. Serv.,310.70,14.62,43186.40,2.09,940.48,105.16,5538.73,13.37,8.72,10.57,11.14,9.80
+215,216.,https://www.screener.in/company/IRCTC/,I R C T C,539.55,31.22,43164.00,1.58,394.49,13.29,1449.47,18.36,49.03,36.82,40.37,36.74
+216,217.,https://www.screener.in/company/ANTHEM/consolidated/,Anthem Bioscienc,760.10,84.94,42695.87,0.00,92.82,-10.85,423.15,-15.00,28.50,25.79,20.97,
+217,218.,https://www.screener.in/company/KALYANKJIL/consolidated/,Kalyan Jewellers,412.75,36.85,42626.35,0.36,416.30,103.14,10343.42,42.12,15.02,11.55,15.01,10.11
+218,219.,https://www.screener.in/company/360ONE/consolidated/,360 ONE,1034.65,34.57,42037.33,1.16,288.74,15.68,1115.47,35.91,12.13,18.86,18.25,17.02
+219,220.,https://www.screener.in/company/BALKRISIND/consolidated/,Balkrishna Inds,2160.80,31.83,41771.98,0.74,382.15,-14.98,2736.79,6.89,16.67,17.29,15.26,17.26
+220,221.,https://www.screener.in/company/PETRONET/consolidated/,Petronet LNG,276.76,11.42,41514.00,3.61,869.61,-3.56,11163.83,-8.69,25.39,23.45,22.02,23.59
+221,222.,https://www.screener.in/company/ASTRAL/consolidated/,Astral,1529.70,79.76,41095.41,0.25,107.70,5.18,1541.50,10.34,19.71,18.68,16.81,18.47
+222,223.,https://www.screener.in/company/PAGEIND/,Page Industries,36785.00,52.95,41029.53,2.45,189.54,5.20,1386.76,5.61,59.40,45.37,44.34,45.35
+223,224.,https://www.screener.in/company/JKCEMENT/consolidated/,J K Cements,5287.00,38.87,40851.72,0.28,173.61,8.41,3463.07,18.18,13.99,15.33,13.29,15.30
+224,225.,https://www.screener.in/company/EMBASSY/consolidated/,Embassy Off.REIT,424.76,140.94,40262.73,0.20,-430.02,-77.05,1204.68,10.95,5.70,3.51,4.15,3.37
+225,226.,https://www.screener.in/company/AIIL/,Authum Invest,471.80,11.01,40066.46,0.04,168.02,-69.18,446.21,-27.76,30.85,32.42,33.48,31.85
+226,227.,https://www.screener.in/company/GLAXO/consolidated/,Glaxosmi. Pharma,2336.40,39.35,39580.03,1.80,295.62,22.82,1041.26,9.67,63.25,44.83,36.39,35.59
+227,228.,https://www.screener.in/company/FLUOROCHEM/consolidated/,Gujarat Fluoroch,3602.00,59.33,39567.97,0.08,102.00,-10.37,1136.00,-1.05,9.89,11.62,13.44,13.34
+228,229.,https://www.screener.in/company/IPCALAB/consolidated/,Ipca Labs.,1530.90,36.78,38839.58,0.26,363.67,26.70,2392.50,6.55,14.72,14.17,10.31,14.60
+229,230.,https://www.screener.in/company/CONCOR/consolidated/,Container Corpn.,508.85,30.33,38754.93,1.81,334.98,-8.93,2307.51,4.49,13.87,9.66,10.75,9.95
+230,231.,https://www.screener.in/company/UBL/consolidated/,United Breweries,1458.60,91.81,38566.14,0.69,81.15,76.72,2072.72,3.62,13.88,8.57,9.73,10.31
+231,232.,https://www.screener.in/company/LTTS/consolidated/,L&T Technology,3626.30,30.00,38439.65,1.60,332.70,23.41,2857.90,8.34,26.35,23.96,22.74,24.27
+232,233.,https://www.screener.in/company/IREDA/,Indian Renewable,135.10,20.16,37952.71,0.44,584.91,37.50,2129.87,25.40,9.37,16.45,17.14,15.46
+233,234.,https://www.screener.in/company/SONACOMS/,Sona BLW Precis.,607.25,55.15,37761.65,0.53,207.34,34.83,1171.58,52.14,15.78,15.58,14.42,15.56
+234,235.,https://www.screener.in/company/3MINDIA/,3M India,33300.00,114.55,37529.10,0.48,-62.05,-199.12,1228.05,12.67,38.17,17.54,23.55,16.84
+235,236.,https://www.screener.in/company/MINDSPACE/consolidated/,Mindspace Busine,467.10,54.85,37119.35,7.11,208.74,127.77,889.95,30.67,7.64,3.38,3.94,3.38
+236,237.,https://www.screener.in/company/AIAENG/consolidated/,AIA Engineering,3949.60,31.65,36857.81,0.41,292.95,14.56,1066.89,0.06,18.92,16.44,17.73,16.18
+237,238.,https://www.screener.in/company/POONAWALLA/consolidated/,Poonawalla Fin,417.20,105.12,36723.97,0.00,150.22,702.03,1818.42,72.03,4.77,3.79,6.38,4.20
+238,239.,https://www.screener.in/company/BLUESTARCO/consolidated/,Blue Star,1781.00,68.52,36619.99,0.51,80.55,-2.00,2925.31,4.20,26.20,19.65,21.48,19.73
+239,240.,https://www.screener.in/company/TATAINVEST/consolidated/,Tata Inv.Corpn.,719.50,83.94,36403.32,0.38,63.83,69.22,39.98,143.34,1.57,1.31,1.32,1.30
+240,241.,https://www.screener.in/company/ASTERDM/consolidated/,Aster DM Health.,701.05,88.99,36322.87,0.71,153.58,41.97,1182.38,18.20,11.40,9.47,7.23,9.31
+241,242.,https://www.screener.in/company/ESCORTS/consolidated/,Escorts Kubota,3241.60,27.84,36266.29,0.86,358.32,38.46,3280.49,11.28,13.59,12.46,11.33,13.14
+242,243.,https://www.screener.in/company/NH/consolidated/,Narayana Hrudaya,1766.60,43.73,36102.38,0.25,126.79,-12.82,2151.17,61.19,20.75,25.14,28.72,22.22
+243,244.,https://www.screener.in/company/ATHERENERG/,Ather Energy,934.85,,35774.20,0.00,-84.60,59.76,953.60,50.20,-65.71,-147.48,-168.87,
+244,245.,https://www.screener.in/company/DALBHARAT/consolidated/,Dalmia BharatLtd,1906.30,30.83,35755.70,0.47,394.00,-9.13,4245.00,3.76,8.03,5.54,5.19,5.66
+245,246.,https://www.screener.in/company/AJANTPHARM/consolidated/,Ajanta Pharma,2822.70,34.76,35265.58,0.99,273.77,17.56,1374.84,19.95,32.37,22.44,22.12,21.65
+246,247.,https://www.screener.in/company/GODFRYPHLP/consolidated/,Godfrey Phillips,2251.00,27.05,35111.49,1.41,343.29,8.20,1828.61,15.09,26.32,17.37,19.15,16.60
+247,248.,https://www.screener.in/company/DELHIVERY/consolidated/,Delhivery,467.05,194.18,34967.77,0.00,39.59,167.51,2804.99,17.94,2.47,-7.69,-4.42,-11.66
+248,249.,https://www.screener.in/company/NAVINFLUOR/consolidated/,Navin Fluo.Intl.,6821.00,52.28,34960.50,0.18,212.62,113.03,937.71,33.78,21.37,15.38,14.72,16.93
+249,250.,https://www.screener.in/company/UCOBANK/,UCO Bank,26.79,12.14,33593.48,1.64,801.15,22.79,6656.33,-1.31,5.55,7.12,7.81,4.17
+250,251.,https://www.screener.in/company/GRSE/,Garden Reach Sh.,2930.80,44.89,33572.90,0.47,303.20,24.14,2119.21,29.06,42.96,24.18,27.86,22.37
+251,252.,https://www.screener.in/company/ITCHOTELS/consolidated/,ITC Hotels,160.57,40.87,33446.35,0.00,236.83,37.46,1230.68,21.20,9.63,,,
+252,253.,https://www.screener.in/company/WELCORP/consolidated/,Welspun Corp,1266.75,21.53,33415.68,0.39,456.36,-32.91,4532.48,25.43,21.24,14.31,14.71,13.56
+253,254.,https://www.screener.in/company/CENTRALBK/consolidated/,Central Bank,36.42,7.38,32965.20,1.65,747.78,-32.49,9697.80,12.07,5.62,8.73,10.75,5.73
+254,255.,https://www.screener.in/company/PGHH/,P & G Hygiene,10146.50,38.32,32936.29,1.68,301.46,12.24,1261.90,1.14,103.79,68.07,78.55,64.11
+255,256.,https://www.screener.in/company/JBCHEPHARM/consolidated/,J B Chemicals &,2043.40,43.53,32808.57,0.76,197.89,21.79,1064.72,10.51,25.79,19.91,19.39,18.95
+256,257.,https://www.screener.in/company/ENDURANCE/consolidated/,Endurance Tech.,2330.60,35.42,32782.88,0.43,221.64,28.19,3608.22,26.20,17.26,13.58,13.33,14.93
+257,258.,https://www.screener.in/company/GODREJIND/consolidated/,Godrej Industrie,959.05,32.10,32301.27,0.00,352.68,22.95,5051.19,4.69,7.83,7.13,7.20,7.89
+258,259.,https://www.screener.in/company/BANDHANBNK/,Bandhan Bank,199.72,26.30,32174.46,0.75,534.14,68.02,5428.43,-0.10,6.41,8.15,9.03,10.26
+259,260.,https://www.screener.in/company/KPRMILL/consolidated/,K P R Mill Ltd,936.60,37.94,32014.30,0.53,208.60,3.14,1467.42,-4.04,19.84,21.72,19.51,21.43
+260,261.,https://www.screener.in/company/EMCURE/consolidated/,Emcure Pharma,1680.10,35.22,31852.94,0.18,231.37,66.63,2363.48,20.42,20.72,21.78,19.89,19.01
+261,262.,https://www.screener.in/company/JUBLFOOD/consolidated/,Jubilant Food.,478.60,95.40,31580.19,0.25,72.88,61.15,2437.22,13.32,13.08,16.59,13.72,18.69
+262,263.,https://www.screener.in/company/CRISIL/consolidated/,CRISIL,4288.70,37.36,31363.27,0.58,233.26,45.93,1057.66,30.06,32.55,28.27,26.98,28.34
+263,264.,https://www.screener.in/company/PWL/consolidated/,Physicswallah,108.58,,31050.54,0.00,102.28,27.66,1082.42,33.68,-2.12,,,
+264,265.,https://www.screener.in/company/SJVN/consolidated/,SJVN,78.98,49.07,31037.52,1.85,224.31,50.56,1081.97,61.25,4.91,8.84,7.29,9.76
+265,266.,https://www.screener.in/company/NHIT/consolidated/,National High,160.05,73.80,30999.29,7.73,112.09,58.27,1001.55,76.71,3.38,,2.45,
+266,267.,https://www.screener.in/company/STARHEALTH/,Star Health Insu,525.65,55.53,30929.43,0.00,111.34,21731.37,4648.07,13.89,8.57,5.34,9.66,2.32
+267,268.,https://www.screener.in/company/HSCL/consolidated/,Himadri Special,607.75,40.81,30663.52,0.10,207.53,29.06,1287.76,13.50,22.16,14.22,16.73,12.87
+268,269.,https://www.screener.in/company/EXIDEIND/consolidated/,Exide Inds.,360.55,36.81,30646.75,0.55,194.97,28.02,4200.59,4.58,8.65,14.52,6.64,14.22
+269,270.,https://www.screener.in/company/LICHSGFIN/consolidated/,LIC Housing Fin.,554.70,5.56,30511.99,1.80,1398.27,-2.57,7208.92,1.97,8.93,13.80,14.68,14.00
+270,271.,https://www.screener.in/company/MEDANTA/consolidated/,Global Health,1117.25,53.04,30037.48,0.04,95.03,-13.19,1121.05,18.83,19.74,14.46,16.88,12.33
+271,272.,https://www.screener.in/company/ANANDRATHI/,Anand Rathi Wea.,3601.60,76.39,29900.71,0.36,102.23,41.14,277.24,29.98,57.47,41.12,42.24,39.14
+272,273.,https://www.screener.in/company/SCHNEIDER/,Schneider Elect.,1243.70,113.64,29736.87,0.00,97.03,16.65,1029.17,20.06,40.90,,109.37,
+273,274.,https://www.screener.in/company/MRPL/consolidated/,M R P L,167.55,15.26,29364.79,2.39,116.99,-68.43,23949.69,-2.63,17.69,21.57,14.83,10.96
+274,275.,https://www.screener.in/company/ABSLAMC/consolidated/,Aditya AMC,1015.20,30.03,29349.06,2.36,187.11,-17.96,458.23,6.85,32.24,27.32,26.42,28.84
+275,276.,https://www.screener.in/company/CHOLAHLDNG/consolidated/,Chola Financial,1556.10,12.34,29220.05,0.08,1385.82,28.70,9948.79,17.20,10.57,18.51,19.13,18.04
+276,277.,https://www.screener.in/company/TVSHLTD/consolidated/,TVS Holdings,14258.00,18.41,28846.93,0.65,969.39,33.08,15275.63,34.48,15.22,18.82,23.17,18.34
+277,278.,https://www.screener.in/company/GLAND/consolidated/,Gland Pharma,1750.80,33.38,28845.55,1.03,261.48,36.05,1695.36,22.49,11.89,12.44,9.22,
+278,279.,https://www.screener.in/company/ITI/,ITI,298.88,,28786.90,0.00,-25.58,68.71,514.65,-50.25,-1.33,-9.69,-19.43,-5.60
+279,280.,https://www.screener.in/company/GODIGIT/,Go Digit General,309.05,52.49,28571.64,0.00,149.42,29.24,2710.87,4.49,13.06,5.84,10.40,
+280,281.,https://www.screener.in/company/IKS/consolidated/,Inventurus Knowl,1654.70,42.82,28405.10,0.00,183.33,41.37,814.95,24.01,27.20,38.75,36.97,
+281,282.,https://www.screener.in/company/KARURVYSYA/,Karur Vysya Bank,293.50,12.34,28367.00,0.74,689.96,39.10,2794.18,12.28,7.38,13.37,16.36,11.08
+282,283.,https://www.screener.in/company/AMBER/consolidated/,Amber Enterp.,8024.00,121.49,28237.79,0.00,-9.34,26.43,2942.82,37.94,14.49,8.15,9.00,8.97
+283,284.,https://www.screener.in/company/ANGELONE/consolidated/,Angel One,308.71,30.73,28119.14,1.55,320.24,83.50,1459.42,38.20,14.76,29.45,25.10,29.28
+284,285.,https://www.screener.in/company/METROBRAND/consolidated/,Metro Brands,1022.85,71.61,27877.44,0.54,130.37,35.71,811.27,15.39,19.42,20.53,22.66,20.92
+285,286.,https://www.screener.in/company/ZFCVINDIA/,ZF Commercial,14699.00,56.15,27869.30,0.13,138.68,15.71,1057.65,10.65,20.15,11.68,14.84,11.62
+286,287.,https://www.screener.in/company/HONAUT/,Honeywell Auto,31030.00,53.49,27430.52,0.34,121.20,-2.51,1168.70,7.14,18.40,14.77,14.30,16.50
+287,288.,https://www.screener.in/company/CPPLUS/consolidated/,Aditya Infotech,2325.60,107.94,27395.12,0.00,95.98,138.82,1139.11,37.32,19.49,28.52,28.48,
+288,289.,https://www.screener.in/company/HEXT/consolidated/,Hexaware Tech.,447.65,18.85,27352.13,2.57,291.60,14.35,3478.20,10.27,30.07,23.13,23.79,23.08
+289,290.,https://www.screener.in/company/PNBHOUSING/consolidated/,PNB Housing,1045.65,11.89,27244.37,0.48,655.80,19.15,2181.53,7.90,9.40,11.41,12.22,11.08
+290,291.,https://www.screener.in/company/KAYNES/consolidated/,Kaynes Tech,4044.40,69.44,27111.50,0.00,76.64,17.66,804.03,21.61,14.28,11.67,11.33,11.63
+291,292.,https://www.screener.in/company/BIRET/consolidated/,Brookfield India,325.92,52.17,27047.48,5.73,201.22,464.38,690.44,14.78,5.38,1.28,1.10,
+292,293.,https://www.screener.in/company/MSUMI/,Motherson Wiring,40.54,43.00,26884.76,1.40,167.30,1.44,3334.62,32.88,38.88,40.76,36.50,
+293,294.,https://www.screener.in/company/ACC/consolidated/,ACC,1422.10,12.66,26705.23,0.53,238.30,-62.87,7146.18,16.87,11.21,11.77,12.58,11.94
+294,295.,https://www.screener.in/company/KIMS/consolidated/,Krishna Institu.,666.70,90.93,26677.26,0.00,51.90,-39.80,997.70,29.17,15.00,21.59,19.01,20.42
+295,296.,https://www.screener.in/company/CDSL/consolidated/,C D S L,1272.00,55.82,26584.80,0.98,132.95,2.48,304.36,9.43,41.96,29.41,29.74,27.03
+296,297.,https://www.screener.in/company/NIACL/consolidated/,New India Assura,160.60,22.19,26466.88,1.12,380.00,8.85,12069.24,12.77,3.59,2.88,2.35,2.74
+297,298.,https://www.screener.in/company/FORCEMOT/consolidated/,Force Motors,19904.00,24.82,26226.03,0.20,278.54,56.59,2549.84,8.23,36.08,16.23,23.98,12.14
+298,299.,https://www.screener.in/company/GUJGASLTD/consolidated/,Gujarat Gas,380.05,22.51,26162.27,1.53,266.84,20.75,3658.41,-11.91,19.50,20.68,17.38,22.47
+299,300.,https://www.screener.in/company/IRB/consolidated/,IRB Infra.Devl.,21.54,32.59,26016.01,0.70,210.79,-24.29,1871.17,-7.62,7.82,4.61,5.29,5.92
+300,301.,https://www.screener.in/company/APOLLOTYRE/consolidated/,Apollo Tyres,408.40,17.75,25937.52,1.22,470.52,43.44,7743.08,11.77,11.44,8.63,10.08,8.13
+301,302.,https://www.screener.in/company/GILLETTE/,Gillette India,7953.50,41.77,25920.46,1.51,172.46,36.91,790.00,15.24,56.06,36.06,38.62,36.17
+302,303.,https://www.screener.in/company/TIMKEN/,Timken India,3428.80,59.93,25791.00,1.05,49.85,-32.92,764.38,13.84,20.93,17.57,18.31,17.23
+303,304.,https://www.screener.in/company/TATAELXSI/,Tata Elxsi,4129.90,36.96,25727.91,1.82,220.35,27.80,993.75,9.40,29.94,31.82,28.66,31.18
+304,305.,https://www.screener.in/company/AWL/consolidated/,AWL Agri Busine.,196.37,24.06,25521.79,0.00,293.06,53.50,21464.78,17.75,18.33,9.50,9.05,11.01
+305,306.,https://www.screener.in/company/TENNIND/consolidated/,Tenneco Clean,621.75,44.42,25094.10,0.00,118.81,10.26,1285.26,14.23,57.30,,37.55,
+306,307.,https://www.screener.in/company/MANAPPURAM/consolidated/,Manappuram Fin.,294.35,61.04,24914.81,1.19,238.56,-14.54,2353.14,-8.07,11.03,17.30,15.51,18.74
+307,308.,https://www.screener.in/company/CESC/consolidated/,CESC,187.53,16.88,24858.42,3.20,304.00,7.55,4005.00,12.47,11.23,12.49,11.87,12.76
+308,309.,https://www.screener.in/company/NBCC/consolidated/,NBCC,91.65,37.27,24745.50,0.73,197.22,-2.79,3022.39,7.59,33.17,21.01,23.91,19.17
+309,310.,https://www.screener.in/company/KIRLOSENG/consolidated/,Kirloskar Oil,1698.20,45.42,24686.34,0.38,109.13,79.61,1872.60,28.82,13.68,13.75,15.98,12.97
+310,311.,https://www.screener.in/company/KIOCL/,KIOCL,406.10,,24680.77,0.00,18.13,137.94,159.65,-11.58,-9.48,2.31,-6.62,2.70
+311,312.,https://www.screener.in/company/AEGISLOG/consolidated/,Aegis Logistics,700.95,31.98,24603.35,1.03,232.63,42.32,1725.40,1.08,13.20,15.38,15.49,14.74
+312,313.,https://www.screener.in/company/SHYAMMETL/consolidated/,Shyam Metalics,873.75,25.15,24389.15,0.52,197.51,-0.24,4421.46,17.71,12.05,16.16,11.06,16.59
+313,314.,https://www.screener.in/company/NUVAMA/consolidated/,Nuvama Wealth,1326.50,23.51,24147.81,2.18,253.62,0.67,1104.19,6.75,20.40,20.90,24.38,
+314,315.,https://www.screener.in/company/PTCIL/consolidated/,PTC Industries,16068.00,361.66,24090.03,0.00,18.35,25.86,155.53,132.41,7.74,7.17,7.50,
+315,316.,https://www.screener.in/company/PFOCUS/consolidated/,Prime Focus,309.95,91.44,24051.83,0.00,69.20,237.06,1207.24,32.74,7.95,-21.74,-39.47,-17.26
+316,317.,https://www.screener.in/company/SUNTV/consolidated/,Sun TV Network,605.60,14.70,23865.76,2.48,324.33,-9.79,862.16,4.02,20.40,19.09,17.94,20.22
+317,318.,https://www.screener.in/company/DEEPAKNTR/consolidated/,Deepak Nitrite,1736.90,43.70,23690.11,0.43,99.82,10.89,1974.97,3.76,16.28,22.66,16.99,23.97
+318,319.,https://www.screener.in/company/TATATECH/consolidated/,Tata Technolog.,581.35,35.95,23605.82,1.44,6.64,-21.70,1365.73,3.67,25.80,19.90,21.67,19.35
+319,320.,https://www.screener.in/company/NXST/consolidated/,Nexus Select,155.29,46.53,23526.44,4.38,139.40,17.41,671.16,12.92,5.17,,,
+320,321.,https://www.screener.in/company/GMDCLTD/consolidated/,G M D C,736.15,36.60,23409.57,1.37,133.06,-9.89,579.15,-11.37,14.06,12.72,14.18,10.95
+321,322.,https://www.screener.in/company/URBANCO/consolidated/,Urban Company,151.66,,23388.71,0.00,-21.26,-109.17,382.68,32.91,2.37,-16.04,-3.85,
+322,323.,https://www.screener.in/company/IGL/consolidated/,Indraprastha Gas,166.02,13.97,23242.83,2.56,392.01,20.58,4067.50,8.21,20.85,19.80,19.49,20.26
+323,324.,https://www.screener.in/company/NETWEB/,Netweb Technol.,4064.80,130.15,23145.25,0.06,73.31,146.67,804.93,141.00,32.45,31.29,29.45,31.23
+324,325.,https://www.screener.in/company/LALPATHLAB/consolidated/,Dr Lal Pathlabs,1367.20,43.43,22908.12,0.88,132.20,-15.18,702.70,16.61,28.29,21.59,22.49,22.11
+325,326.,https://www.screener.in/company/DATAPATTNS/,Data Pattern,4081.70,91.62,22850.98,0.19,58.30,35.76,173.13,47.92,21.00,16.21,14.61,15.90
+326,327.,https://www.screener.in/company/WOCKPHARMA/consolidated/,Wockhardt,1395.60,208.68,22677.41,0.00,61.00,384.30,888.00,23.16,3.75,-0.12,-6.96,-1.66
+327,328.,https://www.screener.in/company/SAILIFE/consolidated/,Sai Life,1069.45,66.78,22648.73,0.00,100.38,97.92,556.46,26.53,14.05,6.33,7.86,7.19
+328,329.,https://www.screener.in/company/GESHIP/consolidated/,GE Shipping Co,1576.80,9.95,22511.53,1.88,812.52,142.21,1454.44,17.59,13.86,16.64,19.86,13.16
+329,330.,https://www.screener.in/company/PINELABS/consolidated/,Pine Labs,193.71,,22243.26,0.00,42.39,311.30,744.27,23.71,-0.49,-6.16,-7.02,
+330,331.,https://www.screener.in/company/HBLENGINE/consolidated/,HBL Engineering,798.50,27.07,22134.02,0.25,220.10,242.37,874.04,93.99,27.33,15.77,20.25,12.77
+331,332.,https://www.screener.in/company/RAMCOCEM/consolidated/,The Ramco Cement,935.10,117.70,22095.70,0.21,385.63,-32.74,2105.68,6.16,4.77,7.46,3.67,8.51
+332,333.,https://www.screener.in/company/PFIZER/,Pfizer,4710.60,28.30,21549.93,0.74,141.84,42.99,645.03,19.90,21.62,18.27,17.30,17.51
+333,334.,https://www.screener.in/company/PPLPHARMA/consolidated/,Piramal Pharma,161.87,,21516.54,0.09,-8.83,-25.01,2751.77,-0.08,2.69,0.03,-0.80,
+334,335.,https://www.screener.in/company/HATSUN/,Hatsun Agro,963.45,55.74,21460.68,0.62,67.14,64.00,2314.63,15.17,13.12,17.96,15.77,17.62
+335,336.,https://www.screener.in/company/BAYERCROP/,Bayer Crop Sci.,4764.10,31.94,21410.86,2.62,95.70,179.82,1106.20,4.62,24.80,23.05,24.12,22.44
+336,337.,https://www.screener.in/company/KPIL/consolidated/,Kalpataru Proj.,1250.30,25.15,21351.69,0.72,149.05,19.70,6665.42,16.27,15.95,10.51,9.72,11.24
+337,338.,https://www.screener.in/company/ASAHIINDIA/consolidated/,Asahi India Glas,836.25,67.98,21318.29,0.24,99.47,32.78,1255.91,11.71,12.45,15.58,15.52,15.32
+338,339.,https://www.screener.in/company/AADHARHFC/consolidated/,Aadhar Hsg. Fin.,488.60,20.43,21288.48,0.00,281.21,22.69,942.71,18.19,11.42,16.41,17.25,16.22
+339,340.,https://www.screener.in/company/ACUTAAS/consolidated/,Acutaas Chemical,2594.10,59.61,21238.19,0.06,134.28,110.88,432.75,40.28,31.56,18.21,18.48,19.13
+340,341.,https://www.screener.in/company/AEGISVOPAK/consolidated/,Aegis Vopak Term,189.62,102.74,21009.73,0.00,61.51,62.72,197.49,22.28,7.01,,7.34,
+341,342.,https://www.screener.in/company/SUMICHEM/,Sumitomo Chemi.,419.15,38.58,20921.69,0.29,74.83,2.27,551.76,-11.35,25.14,20.86,19.01,20.52
+342,343.,https://www.screener.in/company/SARDAEN/consolidated/,Sarda Energy,591.55,19.87,20845.11,0.25,189.88,-7.28,1275.99,-3.27,15.27,17.94,15.05,16.48
+343,344.,https://www.screener.in/company/CREDITACC/,CreditAcc. Gram.,1300.10,42.92,20827.97,0.00,252.09,353.31,1490.41,7.97,9.55,13.58,16.26,13.75
+344,345.,https://www.screener.in/company/RBLBANK/,RBL Bank,336.55,25.30,20810.41,0.30,229.71,234.37,3720.25,7.04,5.77,4.91,5.91,4.91
+345,346.,https://www.screener.in/company/KPITTECH/consolidated/,KPIT Technologi.,759.05,27.35,20808.89,1.12,133.41,-6.28,1617.46,9.44,40.03,26.71,30.38,25.04
+346,347.,https://www.screener.in/company/GALLANTT/consolidated/,Gallantt Ispat L,861.85,43.37,20794.80,0.15,100.41,-11.67,1073.58,-4.00,19.20,11.07,10.73,10.98
+347,348.,https://www.screener.in/company/TATACHEM/consolidated/,Tata Chemicals,809.00,75.76,20610.08,1.36,-69.00,,3550.00,-1.11,3.96,4.88,4.87,10.63
+348,349.,https://www.screener.in/company/ASTRAZEN/,Astrazeneca Phar,8213.00,98.70,20532.50,0.39,32.59,-42.30,611.57,38.90,33.40,21.22,23.20,21.15
+349,350.,https://www.screener.in/company/ATUL/consolidated/,Atul,6817.50,29.61,20071.92,0.37,211.10,66.13,1670.07,15.05,14.87,10.50,9.22,12.49
+350,351.,https://www.screener.in/company/CUB/,City Union Bank,270.09,15.13,20070.13,0.74,359.56,24.86,1855.62,21.07,6.74,12.87,12.89,12.28
+351,352.,https://www.screener.in/company/AFFLE/consolidated/,Affle 3i,1421.70,45.66,20017.02,0.00,119.32,19.06,717.47,19.25,16.82,17.95,15.33,19.02
+352,353.,https://www.screener.in/company/EIHOTEL/consolidated/,EIH,318.95,26.26,19945.99,0.47,254.75,-1.00,872.89,9.09,23.43,7.28,15.95,6.80
+353,354.,https://www.screener.in/company/GPIL/consolidated/,Godawari Power,296.30,26.87,19932.87,0.34,143.45,-1.06,1139.45,-12.19,23.25,27.02,20.25,25.97
+354,355.,https://www.screener.in/company/ONESOURCE/consolidated/,OneSource Speci.,1738.10,651.82,19926.04,0.00,-88.70,-417.62,290.34,-26.04,5.53,-18.62,-17.74,
+355,356.,https://www.screener.in/company/CUBEINVIT/consolidated/,Cube Highways,148.00,993.62,19892.23,6.89,41.04,-21.09,1080.83,27.23,3.91,,,
+356,357.,https://www.screener.in/company/MTARTECH/,MTAR Technologie,6457.10,292.60,19861.78,0.00,35.17,131.84,277.90,59.30,10.51,11.36,10.88,11.92
+357,358.,https://www.screener.in/company/NATCOPHARM/consolidated/,Natco Pharma,1095.75,12.60,19625.96,0.55,151.30,13.91,647.30,36.33,32.78,18.26,23.86,17.70
+358,359.,https://www.screener.in/company/INDIGRID/consolidated/,IndiGrid Trust,172.00,60.07,19574.95,9.52,99.91,76.33,862.24,11.66,7.51,6.63,6.43,7.31
+359,360.,https://www.screener.in/company/SAGILITY/consolidated/,Sagility,41.74,22.36,19539.86,0.12,267.66,34.58,1971.15,35.65,9.58,,4.89,
+360,361.,https://www.screener.in/company/IIFL/consolidated/,IIFL Finance,458.95,11.75,19518.67,0.87,623.26,182.57,3692.50,42.50,10.78,13.83,11.52,13.71
+361,362.,https://www.screener.in/company/EMAMILTD/consolidated/,Emami,444.50,24.15,19402.43,2.25,319.48,17.79,1151.81,9.75,32.42,30.91,29.69,26.63
+362,363.,https://www.screener.in/company/BRIGADE/consolidated/,Brigade Enterpr.,790.00,25.48,19322.88,0.32,205.83,-15.69,1575.11,7.59,13.34,9.94,12.70,9.65
+363,364.,https://www.screener.in/company/NEULANDLAB/consolidated/,Neuland Labs.,15003.00,107.46,19248.68,0.08,40.57,-29.12,439.71,10.47,18.66,16.11,19.45,13.24
+364,365.,https://www.screener.in/company/DCMSHRIRAM/consolidated/,DCM Shriram,1227.50,27.40,19141.92,0.73,212.64,-5.28,3811.22,13.20,11.37,12.70,9.97,14.69
+365,366.,https://www.screener.in/company/BELRISE/consolidated/,Belrise Industri,212.72,39.34,18929.51,0.26,121.97,25.79,2340.52,8.02,14.30,,14.61,
+366,367.,https://www.screener.in/company/KAJARIACER/consolidated/,Kajaria Ceramics,1187.65,36.38,18915.97,0.76,156.56,117.94,1373.35,12.40,23.27,16.01,15.35,16.12
+367,368.,https://www.screener.in/company/SYNGENE/consolidated/,Syngene Intl.,467.65,50.15,18843.46,0.27,147.90,-16.84,1036.50,1.82,10.12,11.44,10.37,12.33
+368,369.,https://www.screener.in/company/AVANTIFEED/consolidated/,Avanti Feeds,1380.70,29.74,18811.43,0.65,163.47,10.40,1383.52,1.31,23.99,16.11,16.29,17.77
+369,370.,https://www.screener.in/company/NAVA/consolidated/,Nava,661.85,20.93,18730.44,1.21,325.71,-11.98,991.12,17.64,17.17,15.73,17.93,14.56
+370,371.,https://www.screener.in/company/RATNAMANI/consolidated/,Ratnamani Metals,2645.00,31.10,18539.33,0.53,135.38,-7.83,1065.83,-19.03,21.51,17.96,19.28,18.06
+371,372.,https://www.screener.in/company/SYRMA/consolidated/,Syrma SGS Tech.,958.95,64.99,18491.48,0.16,110.32,108.80,1264.18,45.36,11.67,9.79,8.92,
+372,373.,https://www.screener.in/company/COHANCE/consolidated/,Cohance Life,483.25,61.48,18487.56,0.00,29.02,-73.81,544.55,-19.47,14.89,21.47,16.75,23.07
+373,374.,https://www.screener.in/company/AARTIIND/consolidated/,Aarti Industries,507.50,49.60,18401.67,0.20,133.00,221.74,2318.00,25.77,6.32,13.33,8.47,14.66
+374,375.,https://www.screener.in/company/ACMESOLAR/consolidated/,ACME Solar Hold.,302.85,36.58,18351.86,0.07,113.70,-3.66,496.79,42.34,8.42,0.56,4.66,
+375,376.,https://www.screener.in/company/CRAFTSMAN/consolidated/,Craftsman Auto,7688.00,52.21,18340.17,0.07,107.11,477.10,2057.28,30.53,11.74,14.77,15.19,14.08
+376,377.,https://www.screener.in/company/ERIS/consolidated/,ERIS Lifescience,1322.90,41.32,18327.84,0.56,108.83,33.18,807.45,11.00,12.22,18.16,15.60,19.57
+377,378.,https://www.screener.in/company/CAMS/,Cams Services,738.60,41.23,18316.14,1.68,121.98,3.53,366.97,5.59,54.75,43.50,41.63,41.07
+378,379.,https://www.screener.in/company/CASTROLIND/,Castrol India,184.82,18.75,18280.96,4.73,242.18,3.74,1545.24,8.67,60.27,44.84,43.40,46.64
+379,380.,https://www.screener.in/company/TRITURBINE/consolidated/,Triveni Turbine,573.25,51.69,18223.33,0.70,91.70,11.43,624.00,23.96,41.36,23.89,27.28,23.77
+380,381.,https://www.screener.in/company/EMMVEE/consolidated/,Emmvee Photovol.,262.40,16.80,18167.13,0.00,392.38,89.43,1738.81,62.25,44.83,50.55,56.39,45.99
+381,382.,https://www.screener.in/company/CARBORUNIV/consolidated/,Carborundum Uni.,951.75,75.09,18130.12,0.42,73.16,-9.99,1290.86,2.82,16.12,14.09,13.75,14.29
+382,383.,https://www.screener.in/company/TDPOWERSYS/consolidated/,TD Power Systems,1152.70,82.00,18006.88,0.11,56.32,25.35,442.68,26.36,30.35,16.71,19.41,13.55
+383,384.,https://www.screener.in/company/CIEINDIA/consolidated/,CIE Automotive,473.75,20.78,17972.29,1.48,249.37,20.42,2611.95,14.93,14.74,10.65,14.75,9.26
+384,385.,https://www.screener.in/company/CGCL/consolidated/,Capri Global,186.18,18.87,17913.38,0.11,282.82,59.12,1384.98,44.67,11.67,11.70,12.62,11.59
+385,386.,https://www.screener.in/company/SUNDRMFAST/consolidated/,Sundram Fasten.,846.20,29.59,17781.06,0.85,161.36,29.71,1693.30,10.63,17.53,16.11,15.29,16.21
+386,387.,https://www.screener.in/company/RRKABEL/consolidated/,R R Kabel,1571.00,35.09,17768.87,0.38,167.95,30.06,2964.14,33.65,28.14,17.73,18.46,16.97
+387,388.,https://www.screener.in/company/HFCL/consolidated/,HFCL,116.03,56.97,17759.58,0.09,184.45,319.21,1824.12,127.81,10.86,8.29,6.81,9.22
+388,389.,https://www.screener.in/company/CENTURYPLY/consolidated/,Century Plyboard,797.65,73.08,17721.63,0.13,65.05,18.53,1350.08,18.38,10.38,16.37,14.93,16.17
+389,390.,https://www.screener.in/company/VTL/consolidated/,Vardhman Textile,612.00,22.19,17704.05,0.82,168.50,-21.02,2505.31,1.62,10.83,10.61,8.57,10.71
+390,391.,https://www.screener.in/company/PSB/,Pun. & Sind Bank,24.93,13.38,17689.29,0.28,421.83,34.86,3029.99,-4.08,5.95,7.63,6.74,1.90
+391,392.,https://www.screener.in/company/544467/consolidated/,N S D L,880.85,46.39,17617.00,0.23,90.32,8.18,458.26,26.01,23.22,17.52,17.35,17.53
+392,393.,https://www.screener.in/company/CHAMBLFERT/consolidated/,Chambal Fert.,438.05,9.17,17550.57,2.28,586.39,9.73,5898.26,19.93,26.76,21.11,17.37,22.70
+393,394.,https://www.screener.in/company/ELGIEQUIP/consolidated/,Elgi Equipments,553.50,42.28,17540.91,0.40,95.20,31.40,1003.40,18.38,21.91,19.56,21.25,17.64
+394,395.,https://www.screener.in/company/CROMPTON/consolidated/,Crompton Gr. Con,272.36,35.84,17537.67,1.10,101.00,2.31,1898.30,7.30,19.01,21.20,17.00,24.10
+395,396.,https://www.screener.in/company/ANANTRAJ/consolidated/,Anant Raj,486.90,33.26,17522.41,0.15,144.23,30.76,641.59,20.00,11.17,6.06,8.50,4.69
+396,397.,https://www.screener.in/company/GRINDWELL/consolidated/,Grindwell Norton,1575.90,44.85,17448.36,1.08,95.58,9.62,752.79,7.14,20.90,18.40,18.41,17.70
+397,398.,https://www.screener.in/company/INOXWIND/consolidated/,Inox Wind,100.95,34.76,17446.56,0.00,126.65,-6.15,1207.45,32.50,11.52,-9.86,-2.78,-9.46
+398,399.,https://www.screener.in/company/GRANULES/consolidated/,Granules India,699.70,28.78,17338.35,0.21,201.57,44.64,1470.61,22.81,15.46,15.16,13.67,16.71
+399,400.,https://www.screener.in/company/JYOTICNC/consolidated/,Jyoti CNC Auto.,749.95,48.13,17055.60,0.00,88.51,10.31,575.90,28.12,24.35,12.84,19.53,8.03
+400,401.,https://www.screener.in/company/KSB/consolidated/,KSB,978.60,61.88,17031.48,0.45,39.80,-22.87,601.30,0.99,24.52,17.28,17.73,16.01
+401,402.,https://www.screener.in/company/BIKAJI/consolidated/,Bikaji Foods,676.65,67.97,16966.08,0.15,62.17,117.64,790.01,10.51,18.16,16.96,18.45,
+402,403.,https://www.screener.in/company/REDINGTON/consolidated/,Redington,215.87,12.04,16876.16,3.15,413.39,8.87,30921.73,15.74,18.90,18.33,17.38,17.43
+403,404.,https://www.screener.in/company/CHENNPETRO/consolidated/,C P C L,1128.35,5.42,16802.42,0.71,1421.85,202.57,16817.32,-2.50,35.11,33.32,23.48,24.89
+404,405.,https://www.screener.in/company/SAMMAANCAP/consolidated/,Sammaan Capital,144.61,13.08,16755.53,0.00,314.08,3.85,2157.54,6.99,3.65,3.30,0.96,7.68
+405,406.,https://www.screener.in/company/JSWCEMENT/consolidated/,JSW Cement,122.47,51.93,16697.13,0.00,130.62,341.24,1621.22,13.16,4.64,5.95,1.60,
+406,407.,https://www.screener.in/company/ABREL/consolidated/,A B Real Estate,1486.20,,16600.21,0.13,-75.31,-183.04,81.17,-60.30,-0.16,1.50,1.25,26.64
+407,408.,https://www.screener.in/company/CHALET/consolidated/,Chalet Hotels,757.70,27.35,16593.19,0.13,124.07,29.32,581.68,27.06,11.13,4.30,10.31,4.26
+408,409.,https://www.screener.in/company/TRAVELFOOD/consolidated/,Travel Food,1259.80,39.21,16588.98,0.00,136.85,35.75,456.17,11.03,40.56,25.14,38.06,
+409,410.,https://www.screener.in/company/ZYDUSWELL/consolidated/,Zydus Wellness,508.55,67.30,16180.06,0.24,-39.90,-643.12,964.90,108.90,6.16,6.09,5.91,6.13
+410,411.,https://www.screener.in/company/VERTIS/consolidated/,Vertis Infra.,107.00,26.65,16156.83,5.61,111.44,6.01,1016.05,102.64,9.51,,10.35,
+411,412.,https://www.screener.in/company/OLAELEC/consolidated/,Ola Electric,36.56,,16125.99,0.00,-487.00,13.65,470.00,-55.02,-28.09,,,
+412,413.,https://www.screener.in/company/FRACTAL/consolidated/,Fractal Analyt.,936.05,76.86,16096.79,0.00,100.10,44.99,854.40,20.81,12.05,-3.50,-1.82,
+413,414.,https://www.screener.in/company/GSPL/consolidated/,Guj.St.Petronet,285.19,15.29,16090.74,1.75,379.05,9.66,3885.00,-10.90,15.16,17.81,14.57,20.82
+414,415.,https://www.screener.in/company/CUPID/,Cupid,119.58,192.43,16079.45,0.00,32.87,196.66,104.40,105.67,17.10,16.31,15.85,18.86
+415,416.,https://www.screener.in/company/ARE&M/,Amara Raja Ener.,874.55,21.20,16006.48,1.20,151.69,-22.07,3350.84,5.90,16.75,13.61,13.53,14.28
+416,417.,https://www.screener.in/company/RUBICON/consolidated/,Rubicon Research,969.95,94.88,15979.96,0.00,72.80,91.23,475.53,51.73,26.05,9.53,18.98,
+417,418.,https://www.screener.in/company/DEEPAKFERT/consolidated/,Deepak Fertilis.,1265.25,18.25,15972.24,0.79,141.49,-43.56,2830.07,9.73,15.67,16.73,16.06,14.33
+418,419.,https://www.screener.in/company/KANSAINER/consolidated/,Kansai Nerolac,197.19,25.81,15945.93,1.27,117.05,-17.78,1981.99,3.13,13.03,11.19,11.36,11.80
+419,420.,https://www.screener.in/company/JAINREC/,Jain Resource,458.95,46.44,15837.71,0.00,126.90,204.10,2676.21,55.22,27.20,,46.02,
+420,421.,https://www.screener.in/company/IFCI/consolidated/,IFCI,58.69,85.67,15812.93,0.00,34.06,-93.52,470.43,13.74,5.03,-6.06,2.35,-10.46
+421,422.,https://www.screener.in/company/BASF/,BASF India,3641.90,40.81,15764.20,0.55,105.14,0.12,3876.54,6.64,18.02,18.29,15.88,15.13
+422,423.,https://www.screener.in/company/SANSERA/consolidated/,Sansera Enginee.,2513.60,57.25,15667.78,0.13,69.42,44.51,907.67,24.71,13.38,12.70,12.42,12.77
+423,424.,https://www.screener.in/company/LMW/consolidated/,LMW,14562.00,128.21,15556.58,0.21,14.66,5.54,758.24,-1.07,4.48,9.43,10.67,8.78
+424,425.,https://www.screener.in/company/AETHER/consolidated/,Aether Industri.,1171.80,69.50,15547.47,0.00,64.48,46.19,317.12,44.36,10.18,,8.44,
+425,426.,https://www.screener.in/company/BHARATCOAL/,Bharat Coking,33.35,121.07,15531.10,0.00,27.28,-58.98,3282.95,-15.08,4.18,15.83,17.61,
+426,427.,https://www.screener.in/company/KFINTECH/consolidated/,KFin Technolog.,895.70,43.81,15455.04,0.84,81.15,-1.11,347.33,22.86,30.48,24.86,24.00,20.31
+427,428.,https://www.screener.in/company/DEVYANI/consolidated/,Devyani Intl.,124.73,,15378.46,0.00,-10.98,2322.76,1440.90,11.32,6.42,,6.35,
+428,429.,https://www.screener.in/company/SHRIPISTON/consolidated/,Shriram Pistons,3491.10,27.39,15378.23,0.29,125.70,17.91,1023.20,20.67,25.70,19.50,23.29,17.58
+429,430.,https://www.screener.in/company/SOBHA/consolidated/,Sobha,1433.40,107.61,15327.75,0.21,15.43,-28.86,943.11,-22.95,6.44,3.43,2.92,5.69
+430,431.,https://www.screener.in/company/POLYMED/consolidated/,Poly Medicure,1512.10,43.46,15326.57,0.23,70.81,-10.98,493.66,16.37,20.08,16.35,16.49,16.84
+431,432.,https://www.screener.in/company/ANURAS/consolidated/,Anupam Rasayan,1343.80,88.93,15298.94,0.06,60.59,73.96,512.45,31.35,7.33,6.14,5.39,6.50
+432,433.,https://www.screener.in/company/PGEL/consolidated/,PG Electroplast,534.00,55.07,15250.34,0.05,61.96,56.70,1412.13,45.93,19.36,15.92,16.68,
+433,434.,https://www.screener.in/company/CCL/consolidated/,CCL Products,1135.10,40.37,15156.75,0.44,100.27,59.06,1050.56,38.52,13.14,17.69,17.66,17.98
+434,435.,https://www.screener.in/company/FINCABLES/consolidated/,Finolex Cables,990.55,22.25,15149.41,0.81,164.03,11.40,1598.62,35.23,17.67,13.96,13.25,14.11
+435,436.,https://www.screener.in/company/FSL/consolidated/,Firstsour.Solu.,213.94,21.52,15126.16,2.57,120.32,26.98,2443.08,16.21,15.37,15.94,15.15,15.33
+436,437.,https://www.screener.in/company/ZENTEC/consolidated/,Zen Technologies,1671.10,78.24,15088.42,0.12,47.24,-68.80,178.08,-45.20,16.18,16.94,18.43,16.96
+437,438.,https://www.screener.in/company/BEML/consolidated/,BEML Ltd,1806.10,60.39,15042.83,0.59,-22.38,-191.68,1083.27,23.69,15.56,7.52,9.37,6.29
+438,439.,https://www.screener.in/company/EIDPARRY/consolidated/,EID Parry,844.00,14.24,15012.46,0.00,437.00,19.13,10315.58,18.29,16.59,13.61,12.77,12.92
+439,440.,https://www.screener.in/company/LTFOODS/consolidated/,L T Foods,430.65,23.00,14954.45,0.70,157.35,9.84,2809.20,23.49,19.18,17.21,17.61,16.28
+440,441.,https://www.screener.in/company/IGIL/consolidated/,International Ge,345.95,28.12,14950.56,0.72,134.55,18.25,319.67,20.63,53.62,,52.48,
+441,442.,https://www.screener.in/company/KEC/consolidated/,KEC International,560.70,20.51,14925.83,0.98,127.46,34.54,6001.35,12.19,17.98,10.52,8.82,12.85
+442,443.,https://www.screener.in/company/TECHNOE/consolidated/,Techno Elec.Engg,1283.25,31.83,14924.14,0.70,119.25,24.23,872.20,37.12,16.54,12.23,12.11,12.32
+443,444.,https://www.screener.in/company/JBMA/consolidated/,JBM Auto,630.15,68.76,14902.69,0.13,59.99,15.83,1613.98,15.60,14.20,14.52,15.10,14.39
+444,445.,https://www.screener.in/company/ABDL/consolidated/,Allied Blenders,531.80,55.46,14874.99,0.68,63.74,19.51,1002.98,2.98,21.08,7.95,11.12,
+445,446.,https://www.screener.in/company/APLLTD/consolidated/,Alembic Pharma,755.00,22.37,14840.52,1.46,131.95,20.99,1876.31,10.84,13.05,13.45,10.61,15.90
+446,447.,https://www.screener.in/company/CHOICEIN/consolidated/,Choice Intl.,663.45,67.90,14780.11,0.00,67.84,16.70,306.71,21.23,17.96,17.79,18.70,16.58
+447,448.,https://www.screener.in/company/JUBLPHARMA/consolidated/,Jubilant Pharmo,926.60,31.98,14760.74,0.54,55.80,-30.84,2122.50,16.51,9.54,5.62,1.41,8.68
+448,449.,https://www.screener.in/company/GABRIEL/,Gabriel India,1025.60,59.77,14732.12,0.46,65.64,41.00,1071.57,15.95,26.14,15.83,18.40,15.70
+449,450.,https://www.screener.in/company/VENTIVE/consolidated/,Ventive Hospital,619.70,44.43,14472.57,0.00,140.50,390.85,685.50,28.37,11.73,,,
+450,451.,https://www.screener.in/company/NIVABUPA/,Niva Bupa Health,78.32,,14469.28,0.00,-87.64,-761.93,1611.03,28.06,7.45,0.91,6.41,-0.94
+451,452.,https://www.screener.in/company/VGUARD/,V-Guard Industri,330.20,56.46,14423.26,0.45,42.34,15.89,1325.92,11.87,17.23,14.63,13.15,15.63
+452,453.,https://www.screener.in/company/STLTECH/consolidated/,Sterlite Tech.,294.80,302.12,14390.15,0.00,59.00,744.40,1441.00,36.98,7.75,0.61,-2.39,5.78
+453,454.,https://www.screener.in/company/IRCON/consolidated/,Ircon Intl.,152.20,23.29,14314.65,1.74,99.85,16.25,2119.04,-18.90,11.60,13.16,14.24,12.75
+454,455.,https://www.screener.in/company/THELEELA/consolidated/,Leela Palaces Hotels,428.25,35.02,14301.75,0.00,171.72,46.17,484.42,14.06,8.72,,,
+455,456.,https://www.screener.in/company/JINDALSAW/consolidated/,Jindal Saw,222.75,14.64,14245.05,0.90,123.68,-52.13,4633.48,-8.19,10.34,11.76,13.88,10.66
+456,457.,https://www.screener.in/company/SPLPETRO/,Supreme Petroch.,757.30,42.55,14240.37,1.32,168.04,59.18,1587.02,3.12,19.23,23.08,16.17,25.16
+457,458.,https://www.screener.in/company/J&KBANK/consolidated/,J & K Bank,129.02,6.63,14207.46,1.67,581.49,10.01,3314.94,3.28,6.15,12.60,15.14,8.71
+458,459.,https://www.screener.in/company/FINEORG/consolidated/,Fine Organic,4628.10,36.24,14189.74,0.24,73.93,-10.59,554.80,7.34,26.39,27.54,28.30,27.85
+459,460.,https://www.screener.in/company/SCI/consolidated/,S C I,304.48,12.51,14182.68,2.16,404.97,436.24,1611.67,22.50,9.81,9.80,10.07,7.44
+460,461.,https://www.screener.in/company/ENGINERSIN/consolidated/,Engineers India,251.94,18.25,14160.10,1.59,347.17,219.30,1210.24,58.29,25.01,17.73,21.03,17.42
+461,462.,https://www.screener.in/company/FIVESTAR/,Five-Star Bus.Fi,479.55,12.88,14155.13,0.42,269.27,-3.53,816.95,8.60,14.76,16.66,17.32,16.62
+462,463.,https://www.screener.in/company/AGARWALEYE/consolidated/,Dr Agarwal's Hea,445.10,110.70,14107.79,0.00,43.63,51.03,529.86,23.02,9.99,6.37,7.83,
+463,464.,https://www.screener.in/company/CEMPRO/consolidated/,Cemindia Project,815.25,23.43,14004.98,0.25,242.17,113.63,2973.49,17.42,33.83,19.12,23.90,15.83
+464,465.,https://www.screener.in/company/MAHSCOOTER/,Mah. Scooters,12244.00,45.06,13993.14,1.80,4.01,-0.25,6.03,-9.32,1.06,0.84,0.84,0.84
+465,466.,https://www.screener.in/company/AZAD/,Azad Engineering,2164.90,113.61,13981.30,0.00,34.04,40.14,155.80,31.38,12.23,10.48,9.18,
+466,467.,https://www.screener.in/company/INGERRAND/,Ingersoll-Rand,4417.70,50.37,13945.80,1.81,71.89,15.75,455.48,19.39,60.02,32.20,38.69,26.62
+467,468.,https://www.screener.in/company/CEATLTD/consolidated/,CEAT,3445.20,18.62,13935.87,0.87,243.81,98.61,4218.89,23.34,18.74,11.53,15.25,11.66
+468,469.,https://www.screener.in/company/DOMS/consolidated/,DOMS Industries,2291.20,62.67,13904.91,0.14,61.41,14.13,592.19,18.18,26.18,20.12,25.40,
+469,470.,https://www.screener.in/company/GRAPHITE/consolidated/,Graphite India,707.10,39.74,13815.01,1.56,67.00,533.25,642.00,22.75,10.11,4.83,4.68,13.71
+470,471.,https://www.screener.in/company/USHAMART/consolidated/,Usha Martin,451.80,27.33,13768.23,0.66,148.03,56.00,979.26,9.28,20.18,17.37,17.10,18.51
+471,472.,https://www.screener.in/company/JSWHL/consolidated/,JSW Holdings,12393.00,95.02,13756.23,0.00,32.12,145.28,32.66,11.77,0.82,0.94,0.97,0.99
+472,473.,https://www.screener.in/company/KIRLOSBROS/consolidated/,Kirl. Brothers,1729.90,33.20,13736.95,0.40,125.40,14.50,1116.20,-2.45,27.59,17.89,20.73,14.97
+473,474.,https://www.screener.in/company/VINATIORGA/,Vinati Organics,1322.30,28.69,13707.71,0.57,108.47,13.52,529.14,1.43,20.61,17.52,16.51,19.57
+474,475.,https://www.screener.in/company/TBOTEK/consolidated/,TBO Tek,1255.40,58.34,13632.11,0.00,53.69,24.17,784.33,85.78,26.68,28.42,35.12,28.61
+475,476.,https://www.screener.in/company/JPPOWER/consolidated/,JP Power Ven.,19.72,21.81,13515.02,0.00,3.77,-97.02,1155.57,1.35,10.26,4.78,6.86,0.66
+476,477.,https://www.screener.in/company/ATLANTAELE/,Atlanta Electric,1751.40,86.23,13467.67,0.00,49.42,125.33,471.82,79.71,50.20,33.34,39.19,
+477,478.,https://www.screener.in/company/ECLERX/consolidated/,eClerx Services,1429.00,20.09,13439.85,0.03,191.81,40.06,1070.33,25.36,27.97,24.70,25.48,22.83
+478,479.,https://www.screener.in/company/JSWDULUX/,JSW Dulux,2950.70,35.70,13437.58,3.39,74.10,-12.92,907.70,-13.59,41.66,26.11,30.26,23.91
+479,480.,https://www.screener.in/company/CANHLIFE/,Canara HSBC,141.30,106.02,13423.50,0.00,34.73,8.23,1374.13,-50.63,8.35,6.52,8.08,6.96
+480,481.,https://www.screener.in/company/PARADEEP/consolidated/,Paradeep Phosph.,128.96,12.96,13388.25,0.78,182.06,2.36,5748.67,15.21,13.72,11.47,9.50,11.57
+481,482.,https://www.screener.in/company/JMFINANCIL/consolidated/,JM Financial,139.07,10.54,13301.58,1.94,318.46,57.35,999.36,-9.65,9.39,8.27,7.35,8.82
+482,483.,https://www.screener.in/company/TRIDENT/consolidated/,Trident,25.97,32.41,13234.20,1.93,44.24,-44.49,1574.46,-5.56,9.48,11.90,9.07,11.94
+483,484.,https://www.screener.in/company/INOXINDIA/consolidated/,Inox India,1457.00,52.29,13224.24,0.14,60.70,26.34,428.56,28.45,37.98,30.02,30.21,34.40
+484,485.,https://www.screener.in/company/504346/,RRPSemiconductor,9639.05,,13132.24,0.00,-0.14,-102.13,0.00,-100.00,80.21,,,
+485,486.,https://www.screener.in/company/PRIVISCL/consolidated/,Privi Speci.,3360.10,43.70,13125.46,0.15,74.85,75.50,604.64,23.18,16.42,11.74,11.10,13.51
+486,487.,https://www.screener.in/company/APTUS/consolidated/,Aptus Value Hou.,260.14,14.65,13026.32,1.73,236.19,23.98,553.60,23.01,15.05,16.67,17.40,16.76
+487,488.,https://www.screener.in/company/CAPLIPOINT/consolidated/,Caplin Point Lab,1709.00,21.17,12990.40,0.35,165.86,17.93,542.77,10.10,25.85,24.56,23.93,25.54
+488,489.,https://www.screener.in/company/BLUEDART/consolidated/,Blue Dart Expres,5465.70,44.61,12970.11,0.46,68.33,30.06,1616.16,6.91,16.33,27.89,23.52,24.98
+489,490.,https://www.screener.in/company/CMPDI/,Central Mine Pla,181.55,21.14,12962.67,0.00,187.82,-32.19,826.88,11.69,38.07,31.80,33.06,
+490,491.,https://www.screener.in/company/ALIVUS/,Alivus Life,1038.15,22.66,12741.87,0.48,150.26,23.35,672.89,4.84,24.92,24.66,20.56,29.44
+491,492.,https://www.screener.in/company/HAPPYFORGE/,Happy Forgings,1348.00,44.49,12718.44,0.22,78.95,22.37,391.31,10.44,19.17,18.10,18.35,18.45
+492,493.,https://www.screener.in/company/RAINBOW/consolidated/,Rainbow Child.,1252.30,49.37,12718.25,0.24,73.90,5.59,445.45,11.90,18.69,19.58,19.70,18.71
+493,494.,https://www.screener.in/company/INDIAMART/consolidated/,Indiamart Inter.,2103.60,26.63,12639.93,1.43,50.20,-72.20,404.30,13.86,28.04,19.45,21.74,21.27
+494,495.,https://www.screener.in/company/AEQUS/consolidated/,Aequs,187.85,,12598.45,0.00,-42.68,17.87,326.17,50.77,1.11,,-14.88,
+495,496.,https://www.screener.in/company/NSLNISP/,NMDC Steel,42.72,,12519.55,0.00,-243.97,67.80,3007.69,41.90,-12.97,-6.08,-8.26,
+496,497.,https://www.screener.in/company/WHIRLPOOL/consolidated/,Whirlpool India,985.60,35.79,12504.49,0.51,26.92,23.54,1773.84,4.05,12.63,8.65,7.39,11.14
+497,498.,https://www.screener.in/company/TEGA/consolidated/,Tega Inds.,1663.40,61.90,12496.74,0.12,19.71,-63.67,403.71,-1.36,17.80,18.50,17.47,17.58
+498,499.,https://www.screener.in/company/AFCONS/,Afcons Infrastr.,339.70,21.19,12493.64,0.74,105.18,-0.17,2973.74,-7.22,22.53,15.13,16.56,15.01
+499,500.,https://www.screener.in/company/FIRSTCRY/consolidated/,Brainbees Solut.,239.21,,12487.96,0.00,-38.70,-468.42,2423.63,11.57,-0.40,-4.59,-8.63,-9.91
